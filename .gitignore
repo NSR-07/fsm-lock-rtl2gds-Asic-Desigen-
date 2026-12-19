@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Simulation / tool scratch
+xcelium.d/
+.simvision/
+*.history
+*.log~
+*.key
+*.shm/
+*.diag
+*.dsn
+*.trn
+waves.shm/
+
+# Cadence tool runtime junk
+.cadence/
+*.tmp
+.nfs*
+pvsUI_ipvs.log
+
+# Large/proprietary PDK files (SCL 180nm) - do not publish
+library/*.gds
+library/*.lib
+library/*.lef
+library/tsl18fs120_scl.v
+library/tsl18fs120_scl_ss.v
+library/tsl18cio150_max.v
+
+# Innovus checkpoints (large, contain embedded PDK libs)
+**/*.enc.dat/
+
+# Big binary outputs (keep source/report summaries)
+*.gds.gz
+
+# Keep map files in library (small)
+!library/*.map

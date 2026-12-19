@@ -1,0 +1,29 @@
+*** Statistics for net list FSM_chip ***
+Number of cells      = 22
+Number of nets       = 17
+Number of tri-nets   = 0
+Number of degen nets = 0
+Number of pins       = 46
+Number of i/os       = 4
+
+Number of nets with    2 terms = 10 (58.8%)
+Number of nets with    3 terms = 3 (17.6%)
+Number of nets with    4 terms = 3 (17.6%)
+Number of nets with    5 terms = 1 (5.9%)
+Number of nets with >=10 terms = 0 (0.0%)
+
+*** 13 Primitives used:
+Primitive pfrelr (4 insts)
+Primitive pc3d01 (3 insts)
+Primitive pc3o01 (1 insts)
+Primitive pv0a (1 insts)
+Primitive pv0i (1 insts)
+Primitive pvda (1 insts)
+Primitive pvdi (1 insts)
+Primitive an04d1 (1 insts)
+Primitive dfnrq1 (3 insts)
+Primitive inv0d0 (2 insts)
+Primitive nd02d1 (1 insts)
+Primitive nd12d1 (1 insts)
+Primitive oan211d1 (2 insts)
+************

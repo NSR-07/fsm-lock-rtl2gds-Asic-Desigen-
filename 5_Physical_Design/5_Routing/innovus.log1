@@ -1,0 +1,1569 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+Options:	
+Date:		Thu Jul  9 16:31:26 2026
+Host:		c2slab.daiict.ac.in (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (12cores*20cpus*12th Gen Intel(R) Core(TM) i7-12700 25600KB)
+OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+License:
+		[16:31:26.193433] Configured Lic search path (21.01-s002): 5281@14.139.1.126
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+<CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+<CMD> suppressMessage ENCEXT-2799
+<CMD> getVersion
+<CMD> getVersion
+<CMD> getVersion
+[INFO] Loading PVS 22.20 fill procedures
+<CMD> win
+<CMD> encMessage warning 0
+Suppress "**WARN ..." messages.
+<CMD> encMessage debug 0
+<CMD> is_common_ui_mode
+<CMD> restoreDesign /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat FSM_chip
+#% Begin load design ... (date=07/09 16:31:56, mem=1014.9M)
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'FSM_chip' saved by 'Innovus' '21.15-s110_1' on 'Thu Jul 9 16:30:53 2026'.
+% Begin Load MMMC data ... (date=07/09 16:31:56, mem=1017.3M)
+% End Load MMMC data ... (date=07/09 16:31:56, total cpu=0:00:00.0, real=0:00:00.0, peak res=1018.1M, current mem=1018.1M)
+default_rc_corner
+
+Loading LEF file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/libs/lef/tsl180l6.lef ...
+
+Loading LEF file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/libs/lef/tsl18fs120_scl.lef ...
+Set DBUPerIGU to M2 pitch 560.
+
+Loading LEF file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/libs/lef/tsl18cio150_6lm.lef ...
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'apc3d01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03ed' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b21eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b25eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3d00' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/viewDefinition.tcl
+Reading max_timing timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib' ...
+Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 104953)
+Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 157476)
+Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 288762)
+Read 534 cells in library 'tsl18fs120_scl_ss' 
+Reading max_timing timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18cio150_max.lib' ...
+Read 93 cells in library 'tsl18cio150_max' 
+Reading min_timing timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib' ...
+Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 104965)
+Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 157496)
+Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 288805)
+Read 534 cells in library 'tsl18fs120_scl_ff' 
+Reading min_timing timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18cio150_min.lib' ...
+Read 93 cells in library 'tsl18cio150_min' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=40.9M, fe_cpu=0.19min, fe_real=0.52min, fe_mem=1124.6M) ***
+% Begin Load netlist data ... (date=07/09 16:31:57, mem=1043.5M)
+*** Begin netlist parsing (mem=1124.6M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'or04d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'or04d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'an02d1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'an02d1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'nd02da' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'nd02da' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'dl03d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'dl03d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'invtd7' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'invtd7' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'slnht2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'slnht2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'nr03d7' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'nr03d7' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Pin 'VDD' of cell 'pvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDDC' of cell 'pvdc' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDDO' of cell 'pvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'pv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'pv0f' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSSC' of cell 'pv0c' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSSO' of cell 'pv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVDD' of cell 'apvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVDDO' of cell 'apvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVSS' of cell 'apv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVSSO' of cell 'apv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Created 627 new cells from 4 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1130.613M, initial mem = 483.883M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1130.6M) ***
+% End Load netlist data ... (date=07/09 16:31:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1062.3M, current mem=1062.3M)
+Set top cell to FSM_chip.
+Hooked 1254 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell FSM_chip ...
+*** Netlist is unique.
+** info: there are 1286 modules.
+** info: there are 12 stdCell insts.
+** info: there are 8 Pad insts.
+
+*** Memory Usage v#1 (Current mem = 1173.027M, initial mem = 483.883M) ***
+*info: set bottom ioPad orient R0
+Reading IO assignment file "/home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/libs/iofile/FSM_chip.io" ...
+**WARN: (IMPFP-53):	Failed to find instance 'u_pv0a_VSSO'.
+Adjusting Core to Left to: 100.5600. Core to Bottom to: 100.5600.
+**WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 0 (derived)
+Vertical Layer M2 offset = 280 (derived)
+Start create_tracks
+Generated pitch 0.56 in M5 is different from 0.84 defined in technology file in preferred direction.
+Loading preference file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/gui.pref.tcl ...
+##  Process: 180           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 180nm process node: total_c_th=5, relative_c_th=0.03 and coupling_c_th=3.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	For postRoute effortLevel low extraction, the coupling_c_th value will be used only when the -capFilterMode parameter of the setExtractRCMode command is set to relAndCoup or relOrCoup. Default value of -capFilterMode parameter in postRoute extraction effortLevel low is relOnly.
+	The accuracy mode for postRoute effortLevel low extraction will be set to 'standard'.
+	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode is 'low'.
+setAnalysisMode -usefulSkew already set.
+**WARN: (IMPOPT-3602):	The specified path group name tdgp_reg2reg_default is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for tdgp_reg2reg_default path_group
+**WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+Type 'man IMPOPT-3602' for more detail.
+Effort level <high> specified for reg2reg path_group
+addStripe will allow jog to connect padcore ring and block ring.
+
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+**WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 321
+Total number of sequential cells: 203
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: bufbd7 buffd2 bufbdf buffda buffd3 bufbda buffd4 bufbd4 bufbd1 bufbd3 buffd7 buffd1 bufbd2
+Total number of usable buffers: 13
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: inv0d2 inv0da invbda invbdk inv0d1 inv0d7 invbd4 inv0d0 invbd2 inv0d4 invbd7 invbdf
+Total number of usable inverters: 12
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: dl04d1 dl03d1 dl02d2 dl03d4 dl04d2 dl02d1 dl01d4 bufbdk dl04d4 dl02d4 dl01d2 dl01d1 dl03d2
+Total number of identified usable delay cells: 13
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+% Begin Load MMMC data post ... (date=07/09 16:31:57, mem=1353.7M)
+% End Load MMMC data post ... (date=07/09 16:31:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1353.7M, current mem=1353.7M)
+Reading floorplan file - /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.fp.gz (mem = 1419.9M).
+% Begin Load floorplan data ... (date=07/09 16:31:57, mem=1353.7M)
+*info: reset 23 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 1000160 1000160)
+**WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Horizontal Layer M1 offset = 0 (derived)
+Vertical Layer M2 offset = 280 (derived)
+Start create_tracks
+Generated pitch 0.56 in M5 is different from 0.84 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.fp.spr.gz (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:30:53 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1357.1M, current mem=1357.1M)
+There are 150 io inst loaded
+There are 2 nets with weight being set
+There are 2 nets with bottomPreferredRoutingLayer being set
+There are 2 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+% End Load floorplan data ... (date=07/09 16:31:58, total cpu=0:00:00.0, real=0:00:01.0, peak res=1359.1M, current mem=1357.2M)
+Reading congestion map file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=07/09 16:31:58, mem=1357.2M)
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=07/09 16:31:58, total cpu=0:00:00.0, real=0:00:00.0, peak res=1359.3M, current mem=1359.2M)
+Loading place ...
+% Begin Load placement data ... (date=07/09 16:31:58, mem=1359.2M)
+Reading placement file - /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:30:53 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1425.9M) ***
+Total net length = 1.232e+03 (7.989e+02 4.331e+02) (ext = 0.000e+00)
+% End Load placement data ... (date=07/09 16:31:58, total cpu=0:00:00.0, real=0:00:00.0, peak res=1359.7M, current mem=1359.7M)
+Reading PG file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Thu Jul  9 16:30:53 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1422.9M) ***
+% Begin Load routing data ... (date=07/09 16:31:58, mem=1360.0M)
+Reading routing file - /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:30:53 2026 Format: 20.1) ...
+*** Total 23 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1422.9M) ***
+% End Load routing data ... (date=07/09 16:31:58, total cpu=0:00:00.0, real=0:00:00.0, peak res=1361.3M, current mem=1360.6M)
+Loading Drc markers ...
+... 26 markers are loaded ...
+... 0 geometry drc markers are loaded ...
+... 0 antenna drc markers are loaded ...
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1425.9M) ***
+Reading dirtyarea snapshot file /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.db.da.gz (Create by Innovus v21.15-s110_1 on Thu Jul  9 16:30:53 2026, version: 4).
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+**WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+Type 'man IMPEXT-2773' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 6 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 6 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 6 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 6 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 2.5 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.08 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.04 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst
+    RC-Corner Name        : default_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+ 
+ Analysis View: best
+    RC-Corner Name        : default_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+Loading rc congestion map /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat/FSM_chip.congmap.gz ...
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=07/09 16:31:58, mem=1371.1M)
+'set_default_switching_activity' finished successfully.
+% End Load power constraints ... (date=07/09 16:31:58, total cpu=0:00:00.0, real=0:00:00.0, peak res=1378.2M, current mem=1378.2M)
+max_delay min_delay
+% Begin load AAE data ... (date=07/09 16:31:58, mem=1401.9M)
+AAE DB initialization (MEM=1486.96 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=07/09 16:31:59, total cpu=0:00:00.4, real=0:00:01.0, peak res=1408.4M, current mem=1408.4M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk_pad...
+    clock_tree clk_pad contains 3 sinks and 0 clock gates.
+  Extracting original clock gating for clk_pad done.
+  The skew group clk_pad/constraints was created. It contains 3 sinks and 1 sources.
+  The skew group clk_pad/constraints was created. It contains 3 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 321
+Total number of sequential cells: 203
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: bufbd7 buffd2 bufbdf buffda buffd3 bufbda buffd4 bufbd4 bufbd1 bufbd3 buffd7 buffd1 bufbd2
+Total number of usable buffers: 13
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: inv0d2 inv0da invbda invbdk inv0d1 inv0d7 invbd4 inv0d0 invbd2 inv0d4 invbd7 invbdf
+Total number of usable inverters: 12
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: dl04d1 dl03d1 dl02d2 dl03d4 dl04d2 dl02d1 dl01d4 bufbdk dl04d4 dl02d4 dl01d2 dl01d1 dl03d2
+Total number of identified usable delay cells: 13
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=07/09 16:31:59, total cpu=0:00:02.2, real=0:00:03.0, peak res=1432.4M, current mem=1415.1M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-200           49  Pin '%s' in macro '%s' has no ANTENNAGAT...
+WARNING   IMPFP-53             1  Failed to find instance '%s'.            
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPEXT-2766          6  The sheet resistance for layer %s is not...
+WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+WARNING   IMPEXT-2776          5  The via resistance between layers %s and...
+WARNING   IMPVL-159         1436  Pin '%s' of cell '%s' is defined in LEF ...
+WARNING   IMPOPT-3602          2  The specified path group name %s is not ...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPPSP-1003          2  Found use of '%s'. This will continue to...
+*** Message Summary: 1507 warning(s), 0 error(s)
+
+<CMD> setDrawView fplan
+<CMD> encMessage warning 1
+<CMD> encMessage debug 0
+wrong # args: should be "llength list"
+<CMD> setNanoRouteMode -routeWithTimingDriven true -routeTdrEffort 0 -routeWithSiDriven true -routeInsertAntennaDiode true -routeAntennaCellName adiode
+<CMD> routeDesign -globalDetail
+#% Begin routeDesign (date=07/09 16:32:19, mem=1469.4M)
+#routeDesign: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1469.44 (MB), peak = 1473.85 (MB)
+AAE_INFO: Pre Route call back at the beginning of routeDesign
+#**INFO: setDesignMode -flowEffort standard
+#**INFO: setDesignMode -powerEffort none
+#WARNING (NRIG-96) Selected single pass global detail route "-globalDetail". Clock eco and post optimizations will not be run. See "man NRIG-96" for more details.
+**INFO: User settings:
+setNanoRouteMode -drouteUseMinSpacingForBlockage    auto
+setNanoRouteMode -drouteUseMultiCutViaEffort        high
+setNanoRouteMode -extractThirdPartyCompatible       false
+setNanoRouteMode -grouteExpTdStdDelay               50.6
+setNanoRouteMode -routeAntennaCellName              adiode
+setNanoRouteMode -routeInsertAntennaDiode           true
+setNanoRouteMode -routeStrictlyHonorNonDefaultRule  false
+setNanoRouteMode -routeTdrEffort                    0
+setNanoRouteMode -routeWithSiDriven                 true
+setNanoRouteMode -routeWithTimingDriven             true
+setDesignMode -flowEffort                           standard
+setDesignMode -process                              180
+setExtractRCMode -coupling_c_th                     3
+setExtractRCMode -engine                            preRoute
+setExtractRCMode -relative_c_th                     0.03
+setExtractRCMode -total_c_th                        5
+setDelayCalMode -enable_high_fanout                 true
+setDelayCalMode -engine                             aae
+setDelayCalMode -ignoreNetLoad                      false
+setDelayCalMode -socv_accuracy_mode                 low
+setSIMode -separate_delta_delay_on_data             true
+
+#default_rc_corner has no qx tech file defined
+#No active RC corner or QRC tech file is missing.
+#**INFO: multi-cut via swapping will not be performed after routing.
+#**INFO: All auto set options tuned by routeDesign will be restored to their original settings on command completion.
+Begin checking placement ... (start mem=1543.1M, init mem=1549.3M)
+IO instance overlap:8
+*info: Placed = 12            
+*info: Unplaced = 0           
+Placement Density:0.38%(339/88921)
+Placement Density (including fixed std cells):0.38%(339/88921)
+Finished checkPlace (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=1549.3M)
+
+changeUseClockNetStatus Option :  -noFixedNetWires 
+*** Changed status on (1) nets in Clock.
+*** End changeUseClockNetStatus (cpu=0:00:00.0, real=0:00:00.0, mem=1549.3M) ***
+% Begin globalDetailRoute (date=07/09 16:32:19, mem=1478.8M)
+
+globalDetailRoute
+
+#Start globalDetailRoute on Thu Jul  9 16:32:19 2026
+#
+#Generating timing data, please wait...
+#19 total nets, 15 already routed, 15 will ignore in trialRoute
+**WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using preRoute extraction or postRoute extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'generateCapTbl' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+#Dump tif for version 2.1
+Total number of fetched objects 19
+End delay calculation. (MEM=1768.56 CPU=0:00:00.0 REAL=0:00:00.0)
+#Generating timing data took: cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1558.06 (MB), peak = 1609.50 (MB)
+#Done generating timing data.
+#create default rule from bind_ndr_rule rule=0x7fb811523450 0x7fb804bb4560
+#WARNING (NRIG-1303) The congestion map does not match the GCELL grid. Clearing the map.
+#Invoke dbWirePreImport deleteTR=1 convert_unrouted=0 selected_only=0 (nr_selected_net=0)
+#num needed restored net=0
+#need_extraction net=0 (total=23)
+#Start reading timing information from file .timing_file_83650.tif.gz ...
+#Read in timing information for 4 ports, 20 instances from timing file .timing_file_83650.tif.gz.
+#NanoRoute Version 21.15-s110_1 NR220912-2004/21_15-UB
+#Total number of trivial nets (e.g. < 2 pins) = 8 (skipped).
+#Total number of routable nets = 15.
+#Total number of nets in the design = 23.
+#14 routable nets do not have any wires.
+#1 routable net has routed wires.
+#14 nets will be global routed.
+#1 detail routed (routable) net has been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#Start routing data preparation on Thu Jul  9 16:32:19 2026
+#
+#Minimum voltage of a net in the design = 0.000.
+#Maximum voltage of a net in the design = 1.980.
+#Voltage range [0.000 - 1.980] has 19 nets.
+#Voltage range [1.620 - 1.980] has 2 nets.
+#Voltage range [0.000 - 0.000] has 2 nets.
+#Build and mark too close pins for the same net.
+#Rebuild pin access data for design.
+#WARNING (NRDB-1028) Some option affecting pin access calculation is set by the user. Pin access is to be recalculated. This incurs runtime.
+#Initial pin access analysis.
+#Detail pin access analysis.
+# M1           H   Track-Pitch = 0.5600    Line-2-Via Pitch = 0.4850
+# M2           V   Track-Pitch = 0.5600    Line-2-Via Pitch = 0.5600
+# M3           H   Track-Pitch = 0.5600    Line-2-Via Pitch = 0.5600
+# M4           V   Track-Pitch = 0.5600    Line-2-Via Pitch = 0.5600
+# M5           H   Track-Pitch = 0.8400    Line-2-Via Pitch = 0.5600
+# TOP_M        V   Track-Pitch = 1.1200    Line-2-Via Pitch = 0.9500
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1598.00 (MB), peak = 1631.00 (MB)
+#Regenerating Ggrids automatically.
+#Auto generating G-grids with size=15 tracks, using layer M3's pitch = 0.5600.
+#Using automatically generated G-grids.
+#(check_and_prepare_match_target_file) no match_target_file in constraint. quit
+#Done routing data preparation.
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1600.81 (MB), peak = 1631.00 (MB)
+#
+#Finished routing data preparation on Thu Jul  9 16:32:19 2026
+#
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 8.97 (MB)
+#Total memory = 1600.81 (MB)
+#Peak memory = 1631.00 (MB)
+#
+#
+#Start global routing on Thu Jul  9 16:32:19 2026
+#
+#
+#Start global routing initialization on Thu Jul  9 16:32:19 2026
+#
+#Number of eco nets is 0
+#
+#Start global routing data preparation on Thu Jul  9 16:32:19 2026
+#
+#Start routing resource analysis on Thu Jul  9 16:32:19 2026
+#
+#Routing resource analysis is done on Thu Jul  9 16:32:19 2026
+#
+#  Resource Analysis:
+#
+#               Routing  #Avail      #Track     #Total     %Gcell
+#  Layer      Direction   Track     Blocked      Gcell    Blocked
+#  --------------------------------------------------------------
+#  M1             H         374        1411       14161    74.61%
+#  M2             V         409        1377       14161    74.53%
+#  M3             H         430        1355       14161    74.32%
+#  M4             V         402        1384       14161    74.86%
+#  M5             H         265         925       14161    74.83%
+#  TOP_M          V         197         695       14161    75.36%
+#  --------------------------------------------------------------
+#  Total                   2079      77.51%       84966    74.75%
+#
+#
+#
+#
+#Global routing data preparation is done on Thu Jul  9 16:32:19 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1602.68 (MB), peak = 1631.00 (MB)
+#
+#
+#Global routing initialization is done on Thu Jul  9 16:32:19 2026
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1602.68 (MB), peak = 1631.00 (MB)
+#
+#start global routing iteration 1...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1607.01 (MB), peak = 1631.00 (MB)
+#
+#start global routing iteration 2...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1607.01 (MB), peak = 1631.00 (MB)
+#
+#
+#Total number of trivial nets (e.g. < 2 pins) = 8 (skipped).
+#Total number of routable nets = 15.
+#Total number of nets in the design = 23.
+#
+#15 routable nets have routed wires.
+#1 detail routed (routable) net has been constrained (e.g. have preferred extra spacing, require shielding etc.)
+#
+#Routed nets constraints summary:
+#-----------------------------
+#        Rules   Unconstrained  
+#-----------------------------
+#      Default              14  
+#-----------------------------
+#        Total              14  
+#-----------------------------
+#
+#Routing constraints summary of the whole design:
+#------------------------------------------
+#        Rules   Pref Layer   Unconstrained  
+#------------------------------------------
+#      Default            1              14  
+#------------------------------------------
+#        Total            1              14  
+#------------------------------------------
+#
+#
+#  Congestion Analysis: (blocked Gcells are excluded)
+#
+#                 OverCon          
+#                  #Gcell    %Gcell
+#     Layer           (1)   OverCon
+#  --------------------------------
+#  M1            1(0.03%)   (0.03%)
+#  M2            0(0.00%)   (0.00%)
+#  M3            1(0.03%)   (0.03%)
+#  M4            0(0.00%)   (0.00%)
+#  M5            1(0.03%)   (0.03%)
+#  TOP_M         0(0.00%)   (0.00%)
+#  --------------------------------
+#     Total      3(0.01%)   (0.01%)
+#
+#  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+#  Overflow after GR: 0.01% H + 0.00% V
+#
+#Hotspot report including placement blocked areas
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      layer     |    max hotspot    |   total hotspot   |            hotspot bbox             |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |       M1(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |       M2(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |       M3(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |       M4(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |       M5(H)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] |    TOP_M(V)    |              0.00 |              0.00 |   (none)                            |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |      worst     |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+[hotspot] |   all layers   |              0.00 |              0.00 |                                     |
+[hotspot] +----------------+-------------------+-------------------+-------------------------------------+
+Local HotSpot Analysis (blockage included) (3d): normalized congestion max/total hotspot area = 0.00/0.00 (area is in unit of 4 std-cell row bins)
+#Complete Global Routing.
+#Total wire length = 1335 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 109 um.
+#Total wire length on LAYER M2 = 356 um.
+#Total wire length on LAYER M3 = 699 um.
+#Total wire length on LAYER M4 = 163 um.
+#Total wire length on LAYER M5 = 8 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 75
+#Up-Via Summary (total 75):
+#           
+#-----------------------
+# M1                 39
+# M2                 29
+# M3                  5
+# M4                  2
+#-----------------------
+#                    75 
+#
+#Max overcon = 1 tracks.
+#Total overcon = 0.01%.
+#Worst layer Gcell overcon rate = 0.03%.
+#
+#Global routing statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 6.62 (MB)
+#Total memory = 1607.43 (MB)
+#Peak memory = 1631.00 (MB)
+#
+#Finished global routing on Thu Jul  9 16:32:19 2026
+#
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1606.21 (MB), peak = 1631.00 (MB)
+#Start Track Assignment.
+#Done with 17 horizontal wires in 4 hboxes and 16 vertical wires in 4 hboxes.
+#Done with 3 horizontal wires in 4 hboxes and 0 vertical wires in 4 hboxes.
+#Done with 4 horizontal wires in 4 hboxes and 4 vertical wires in 4 hboxes.
+#
+#Track assignment summary:
+# layer   (wire length)   (overlap)     (long ovlp)	(with obs/pg/clk)  
+#------------------------------------------------------------------------
+# M1           103.83 	  0.00%  	  0.00% 	  0.00%
+# M2           334.88 	  0.00%  	  0.00% 	  0.00%
+# M3           565.04 	  0.00%  	  0.00% 	  0.00%
+# M4            30.24 	  0.00%  	  0.00% 	  0.00%
+# M5             5.88 	  0.00%  	  0.00% 	  0.00%
+# TOP_M          0.00 	  0.00%  	  0.00% 	  0.00%
+#------------------------------------------------------------------------
+# All        1039.87  	  0.00% 	  0.00% 	  0.00%
+#Complete Track Assignment.
+#Total wire length = 1295 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 104 um.
+#Total wire length on LAYER M2 = 347 um.
+#Total wire length on LAYER M3 = 680 um.
+#Total wire length on LAYER M4 = 159 um.
+#Total wire length on LAYER M5 = 6 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 75
+#Up-Via Summary (total 75):
+#           
+#-----------------------
+# M1                 39
+# M2                 29
+# M3                  5
+# M4                  2
+#-----------------------
+#                    75 
+#
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1606.43 (MB), peak = 1631.00 (MB)
+#
+#number of short segments in preferred routing layers
+#	
+#	
+#
+#Routing data preparation, pin analysis, global routing and track assignment statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 14.98 (MB)
+#Total memory = 1606.43 (MB)
+#Peak memory = 1631.00 (MB)
+#
+#Start Detail Routing..
+#start initial detail routing ...
+#   number of violations = 0
+#2 out of 162 instances (1.2%) need to be verified(marked ipoed), dirty area = 0.0%.
+#0.5% of the total area is being checked for drcs
+#0.5% of the total area was checked
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1611.89 (MB), peak = 1663.59 (MB)
+#Complete Detail Routing.
+#Total wire length = 1350 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 174 um.
+#Total wire length on LAYER M2 = 394 um.
+#Total wire length on LAYER M3 = 620 um.
+#Total wire length on LAYER M4 = 162 um.
+#Total wire length on LAYER M5 = 0 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 69
+#Up-Via Summary (total 69):
+#           
+#-----------------------
+# M1                 41
+# M2                 23
+# M3                  5
+#-----------------------
+#                    69 
+#
+#Total number of DRC violations = 0
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 5.46 (MB)
+#Total memory = 1611.89 (MB)
+#Peak memory = 1663.59 (MB)
+#
+#start routing for process antenna violation fix ...
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1611.96 (MB), peak = 1663.59 (MB)
+#
+#Total wire length = 1350 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 174 um.
+#Total wire length on LAYER M2 = 378 um.
+#Total wire length on LAYER M3 = 620 um.
+#Total wire length on LAYER M4 = 178 um.
+#Total wire length on LAYER M5 = 0 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 73
+#Up-Via Summary (total 73):
+#           
+#-----------------------
+# M1                 41
+# M2                 25
+# M3                  7
+#-----------------------
+#                    73 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Total wire length = 1350 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 174 um.
+#Total wire length on LAYER M2 = 378 um.
+#Total wire length on LAYER M3 = 620 um.
+#Total wire length on LAYER M4 = 178 um.
+#Total wire length on LAYER M5 = 0 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 73
+#Up-Via Summary (total 73):
+#           
+#-----------------------
+# M1                 41
+# M2                 25
+# M3                  7
+#-----------------------
+#                    73 
+#
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#
+#Start Post Route wire spreading..
+#
+#Start DRC checking..
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1612.34 (MB), peak = 1663.59 (MB)
+#CELL_VIEW FSM_chip,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#
+#Start data preparation for wire spreading...
+#
+#Data preparation is done on Thu Jul  9 16:32:20 2026
+#
+#
+#Start Post Route Wire Spread.
+#Done with 3 horizontal wires in 8 hboxes and 5 vertical wires in 8 hboxes.
+#Complete Post Route Wire Spread.
+#
+#Total wire length = 1359 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 176 um.
+#Total wire length on LAYER M2 = 383 um.
+#Total wire length on LAYER M3 = 621 um.
+#Total wire length on LAYER M4 = 178 um.
+#Total wire length on LAYER M5 = 0 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 73
+#Up-Via Summary (total 73):
+#           
+#-----------------------
+# M1                 41
+# M2                 25
+# M3                  7
+#-----------------------
+#                    73 
+#
+#
+#Start DRC checking..
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1612.26 (MB), peak = 1663.59 (MB)
+#CELL_VIEW FSM_chip,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#   number of violations = 0
+#cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1612.26 (MB), peak = 1663.59 (MB)
+#CELL_VIEW FSM_chip,init has no DRC violation.
+#Total number of DRC violations = 0
+#Total number of process antenna violations = 0
+#Total number of net violated process antenna rule = 0
+#Post Route wire spread is done.
+#Total wire length = 1359 um.
+#Total half perimeter of net bounding box = 1262 um.
+#Total wire length on LAYER M1 = 176 um.
+#Total wire length on LAYER M2 = 383 um.
+#Total wire length on LAYER M3 = 621 um.
+#Total wire length on LAYER M4 = 178 um.
+#Total wire length on LAYER M5 = 0 um.
+#Total wire length on LAYER TOP_M = 0 um.
+#Total number of vias = 73
+#Up-Via Summary (total 73):
+#           
+#-----------------------
+# M1                 41
+# M2                 25
+# M3                  7
+#-----------------------
+#                    73 
+#
+#detailRoute Statistics:
+#Cpu time = 00:00:00
+#Elapsed time = 00:00:00
+#Increased memory = 5.83 (MB)
+#Total memory = 1612.26 (MB)
+#Peak memory = 1663.59 (MB)
+#	no debugging net set
+#
+#globalDetailRoute statistics:
+#Cpu time = 00:00:01
+#Elapsed time = 00:00:01
+#Increased memory = 140.92 (MB)
+#Total memory = 1619.68 (MB)
+#Peak memory = 1663.59 (MB)
+#Number of warnings = 2
+#Total number of warnings = 3
+#Number of fails = 0
+#Total number of fails = 0
+#Complete globalDetailRoute on Thu Jul  9 16:32:20 2026
+#
+% End globalDetailRoute (date=07/09 16:32:20, total cpu=0:00:00.7, real=0:00:01.0, peak res=1663.6M, current mem=1619.4M)
+#Default setup view is reset to worst.
+#Default setup view is reset to worst.
+AAE_INFO: Post Route call back at the end of routeDesign
+#routeDesign: cpu time = 00:00:01, elapsed time = 00:00:01, memory = 1617.42 (MB), peak = 1663.59 (MB)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPEXT-6197          1  The Cap table file is not specified. Thi...
+*** Message Summary: 1 warning(s), 0 error(s)
+
+#% End routeDesign (date=07/09 16:32:20, total cpu=0:00:00.8, real=0:00:01.0, peak res=1663.6M, current mem=1617.4M)
+All 19 nets 50 terms of cell FSM_chip are properly connected
+<CMD> reportCongestion -overflow -hotSpot > ./FSM_chip_postRoute_congestion.rpt
+Usage: (0.0%H 0.0%V) = (0.000e+00um 0.000e+00um) = (0 0)
+Overflow: 0 = 0 (0.00% H) + 0 (0.00% V)
+
+Congestion distribution:
+
+Remain	cntH		cntV
+--------------------------------------
+--------------------------------------
+  1:	57	 0.66%	50	 0.61%
+  2:	177	 2.03%	14	 0.17%
+  3:	88	 1.01%	0	 0.00%
+  4:	10	 0.11%	0	 0.00%
+  5:	8367	96.18%	8187	99.22%
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+<CMD> clearDrc
+<CMD> is_common_ui_mode
+<CMD> reportCongestion -hotspot > userDrawHotSpots.txt
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+<CMD> saveDesign ./FSM_chip_detailedRoute.enc
+#% Begin save design ... (date=07/09 16:32:20, mem=1620.7M)
+% Begin Save ccopt configuration ... (date=07/09 16:32:20, mem=1620.7M)
+% End Save ccopt configuration ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1621.1M, current mem=1621.1M)
+% Begin Save netlist data ... (date=07/09 16:32:20, mem=1621.1M)
+Writing Binary DB to ./FSM_chip_detailedRoute.enc.dat/FSM_chip.v.bin in single-threaded mode...
+% End Save netlist data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1621.4M, current mem=1621.4M)
+Saving symbol-table file ...
+Saving congestion map file ./FSM_chip_detailedRoute.enc.dat/FSM_chip.route.congmap.gz ...
+% Begin Save AAE data ... (date=07/09 16:32:20, mem=1621.9M)
+Saving AAE Data ...
+AAE DB initialization (MEM=1754.02 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End Save AAE data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1622.6M, current mem=1622.6M)
+Saving preference file ./FSM_chip_detailedRoute.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=07/09 16:32:20, mem=1623.3M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1624.2M, current mem=1624.2M)
+Saving PG file ./FSM_chip_detailedRoute.enc.dat/FSM_chip.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:32:20 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1754.5M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=07/09 16:32:20, mem=1624.2M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1624.5M, current mem=1624.5M)
+% Begin Save routing data ... (date=07/09 16:32:20, mem=1624.5M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1754.5M) ***
+% End Save routing data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1624.7M, current mem=1624.7M)
+Saving property file ./FSM_chip_detailedRoute.enc.dat/FSM_chip.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1757.5M) ***
+#Saving pin access data to file ./FSM_chip_detailedRoute.enc.dat/FSM_chip.apa ...
+#
+% Begin Save power constraints data ... (date=07/09 16:32:20, mem=1625.7M)
+% End Save power constraints data ... (date=07/09 16:32:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1625.7M, current mem=1625.7M)
+default_rc_corner
+Generated self-contained design FSM_chip_detailedRoute.enc.dat
+#% End save design ... (date=07/09 16:32:20, total cpu=0:00:00.3, real=0:00:00.0, peak res=1628.6M, current mem=1628.6M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> setUsefulSkewMode -maxSkew false -noBoundary false -useCells {dl03d2 buffd1 bufbd2 buffd7 dl01d1 bufbd1 bufbd3 dl01d2 bufbd4 dl02d4 dl04d4 buffd4 bufbdk bufbda bufbd3 dl01d4 dl02d1 dl04d2 dl03d4 dl02d2 buffda bufbdf dl03d1 buffd2 bufbd7 dl04d1 inv0d4 invbdf invbd7 inv0d0 invbd2 invbd4 inv0d7 inv0d1 invbdk inv0da invbda inv0d2} -maxAllowedDelay 1 -ecoRoute true -macroOnly false
+<CMD> setOptMode -effort high -powerEffort NONE -leakageToDynamicRatio 1 -reclaimArea true -simplifyNetlist true -swapPin true -restruct true -deleteInst true -downsizeInst true -setupTargetSlack 0.2 -holdTargetSlack 0.2 -maxDensity 0.95 -drcMargin 0.1 -usefulSkew true -usefulSkewPostRoute true
+setAnalysisMode -usefulSkew already set.
+<CMD> report_timing -collection -late
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: deleting AAE DB due to opIsDesignInPostRouteState() is changed ...
+AAE DB initialization (MEM=1804.49 CPU=0:00:00.0 REAL=0:00:00.0) 
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Extraction called for design 'FSM_chip' of instances=162 and nets=23 using extraction engine 'preRoute' .
+PreRoute RC Extraction called for design FSM_chip.
+RC Extraction called in multi-corner(1) mode.
+**WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using preRoute extraction or postRoute extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'generateCapTbl' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+Type 'man IMPEXT-6197' for more detail.
+RCMode: PreRoute
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+PreRoute extraction is honoring NDR/Shielding/ExtraSpace for clock nets.
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+PreRoute RC Extraction DONE (CPU Time: 0:00:00.0  Real Time: 0:00:01.0  MEM: 1804.488M)
+Start delay calculation (fullDC) (1 T). (MEM=1825.31)
+Total number of fetched objects 19
+End delay calculation. (MEM=1907.36 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1907.36 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> report_timing -collection -late
+<CMD> report_timing -collection -late
+<CMD> report_timing -collection -late
+<CMD> report_timing -collection -early
+**WARN: (TCLCMD-1681):	The software has performed a full/partial timing reset. All existing timing path and timing point collection references have been invalidated and may no longer be referenced.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=1891.15)
+Total number of fetched objects 19
+End delay calculation. (MEM=1918.44 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1918.44 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> report_timing -collection -early
+<CMD> report_timing -collection -early
+<CMD> report_timing -collection -early
+<CMD> timeDesign -postRoute > ./FSM_chip_postRoute_setup.rpt
+Switching SI Aware to true by default in postroute mode   
+AAE_INFO: switching -siAware from false to true ...
+**WARN: (TCLCMD-1681):	The software has performed a full/partial timing reset. All existing timing path and timing point collection references have been invalidated and may no longer be referenced.
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+*** timeDesign #1 [begin] : totSession cpu/real = 0:00:15.7/0:00:51.0 (0.3), mem = 1900.7M
+**WARN: (IMPEXT-3493):	The design extraction status has been reset by set_analysis_view/update_rc_corner or setExtractRCMode  command. The parasitic data can be regenerated either by extracting the design using the extractRC command or by loading the SPEF or RCDB file(s). To prevent resetting of the extraction status, avoid changing extraction modes.
+Type 'man IMPEXT-3493' for more detail.
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+Extraction called for design 'FSM_chip' of instances=162 and nets=23 using extraction engine 'postRoute' at effort level 'low' .
+PostRoute (effortLevel low) RC Extraction called for design FSM_chip.
+RC Extraction called in multi-corner(1) mode.
+**WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using preRoute extraction or postRoute extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'generateCapTbl' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+Type 'man IMPEXT-6197' for more detail.
+**WARN: (IMPEXT-3032):	Because the cap table file was not provided, it will be created internally with the following process info:
+* Layer Id             : 1 - M1
+      Thickness        : 0.54
+      Min Width        : 0.23
+      Layer Dielectric : 4.1
+* Layer Id             : 2 - M2
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 3 - M3
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 4 - M4
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 5 - M5
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 6 - M6
+      Thickness        : 0.84
+      Min Width        : 0.44
+      Layer Dielectric : 4.1
+extractDetailRC Option : -outfile /tmp/innovus_temp_83650_c2slab.daiict.ac.in_vlsi_3ilHk4/FSM_chip_83650_c868lA.rcdb.d  -basic
+RC Mode: PostRoute -effortLevel low [Basic CapTable, LEF Resistances]
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Coupling Cap. Scaling Factor : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+Initializing multi-corner resistance tables ...
+Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1908.7M)
+Extracted 11.1111% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 21.2963% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 31.4815% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 41.6667% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 51.8519% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 61.1111% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 71.2963% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 81.4815% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 91.6667% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Extracted 100% (CPU Time= 0:00:00.0  MEM= 1956.7M)
+Number of Extracted Resistors     : 198
+Number of Extracted Ground Cap.   : 198
+Number of Extracted Coupling Cap. : 212
+Filtering XCap in 'relativeOnly' mode using values relative_c_threshold=0.03 and total_c_threshold=5fF.
+Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1932.7M)
+PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:00:00.1  Real Time: 0:00:00.0  MEM: 1932.715M)
+Starting delay calculation for Setup views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1942.32)
+Initializing multi-corner resistance tables ...
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  87.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1910.32 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1910.32 CPU=0:00:00.0 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1934.3M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1934.3M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1869.44)
+Glitch Analysis: View worst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View worst -- Total Number of Nets Analyzed = 19. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1916.14 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1916.14 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.2 real=0:00:00.0 totSessionCpu=0:00:16.0 mem=1940.1M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ worst 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  6.029  | 16.793  |  6.029  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|    4    |    3    |    4    |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Density: 0.381%
+------------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 0.51 sec
+Total Real time: 1.0 sec
+Total Memory Usage: 1890.726562 Mbytes
+Reset AAE Options
+*** timeDesign #1 [finish] : cpu/real = 0:00:00.5/0:00:01.1 (0.5), totSession cpu/real = 0:00:16.1/0:00:52.1 (0.3), mem = 1890.7M
+<CMD> timeDesign -postRoute -hold > ./FSM_chip_postRoute_hold.rpt
+*** timeDesign #2 [begin] : totSession cpu/real = 0:00:16.1/0:00:52.1 (0.3), mem = 1890.7M
+ Reset EOS DB
+Ignoring AAE DB Resetting ...
+Extraction called for design 'FSM_chip' of instances=162 and nets=23 using extraction engine 'postRoute' at effort level 'low' .
+PostRoute (effortLevel low) RC Extraction called for design FSM_chip.
+RC Extraction called in multi-corner(1) mode.
+**WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using preRoute extraction or postRoute extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'generateCapTbl' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+Type 'man IMPEXT-6197' for more detail.
+**WARN: (IMPEXT-3032):	Because the cap table file was not provided, it will be created internally with the following process info:
+* Layer Id             : 1 - M1
+      Thickness        : 0.54
+      Min Width        : 0.23
+      Layer Dielectric : 4.1
+* Layer Id             : 2 - M2
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 3 - M3
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 4 - M4
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 5 - M5
+      Thickness        : 0.54
+      Min Width        : 0.28
+      Layer Dielectric : 4.1
+* Layer Id             : 6 - M6
+      Thickness        : 0.84
+      Min Width        : 0.44
+      Layer Dielectric : 4.1
+extractDetailRC Option : -outfile /tmp/innovus_temp_83650_c2slab.daiict.ac.in_vlsi_3ilHk4/FSM_chip_83650_c868lA.rcdb.d -maxResLength 200  -basic
+RC Mode: PostRoute -effortLevel low [Basic CapTable, LEF Resistances]
+      RC Corner Indexes            0   
+Capacitance Scaling Factor   : 1.00000 
+Coupling Cap. Scaling Factor : 1.00000 
+Resistance Scaling Factor    : 1.00000 
+Clock Cap. Scaling Factor    : 1.00000 
+Clock Res. Scaling Factor    : 1.00000 
+Shrink Factor                : 1.00000
+Initializing multi-corner resistance tables ...
+Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1890.7M)
+Extracted 11.1111% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 21.2963% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 31.4815% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 41.6667% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 51.8519% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 61.1111% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 71.2963% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 81.4815% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 91.6667% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Extracted 100% (CPU Time= 0:00:00.0  MEM= 1954.7M)
+Number of Extracted Resistors     : 198
+Number of Extracted Ground Cap.   : 198
+Number of Extracted Coupling Cap. : 212
+Filtering XCap in 'relativeOnly' mode using values relative_c_threshold=0.03 and total_c_threshold=5fF.
+Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1931.5M)
+PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:00:00.1  Real Time: 0:00:00.0  MEM: 1931.465M)
+Starting delay calculation for Hold views
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 1 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1891.37)
+*** Calculating scaling factor for min_timing libraries using the default operating condition of each library.
+Initializing multi-corner resistance tables ...
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  87.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1911.59 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1911.59 CPU=0:00:00.0 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1935.6M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1935.6M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1879.71)
+Glitch Analysis: View best -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View best -- Total Number of Nets Analyzed = 19. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1919.88 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1919.88 CPU=0:00:00.0 REAL=0:00:00.0)
+*** Done Building Timing Graph (cpu=0:00:00.2 real=0:00:00.0 totSessionCpu=0:00:16.6 mem=1943.9M)
+
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ best 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.332  |  0.332  |  2.956  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|    4    |    3    |    4    |
++--------------------+---------+---------+---------+
+
+Density: 0.381%
+------------------------------------------------------------------
+Reported timing to dir ./timingReports
+Total CPU time: 0.47 sec
+Total Real time: 0.0 sec
+Total Memory Usage: 1851.152344 Mbytes
+Reset AAE Options
+*** timeDesign #2 [finish] : cpu/real = 0:00:00.5/0:00:00.6 (0.8), totSession cpu/real = 0:00:16.6/0:00:52.7 (0.3), mem = 1851.2M
+<CMD> addFiller -doDRC -fitGap -markFixed -cell {feedth feedth3 feedth9} -prefix FILLER
+**WARN: (IMPSP-9057):	Fillers being added in a FIXED mode to the whole design. Some subsequent 
+operations, such as antenna fixing, may fail due to fillers being marked 
+as 'FIXED'. If this was not intended, use deleteFiller command to undo.
+**WARN: (IMPSP-5217):	addFiller command is running on a postRoute database. It is recommended to be followed by ecoRoute -target command to make the DRC clean.
+Type 'man IMPSP-5217' for more detail.
+*INFO: Adding fillers to top-module.
+*INFO:   Added 3110 filler insts (cell feedth9 / prefix FILLER).
+*INFO:   Added 63 filler insts (cell feedth3 / prefix FILLER).
+*INFO:   Added 68 filler insts (cell feedth / prefix FILLER).
+*INFO: Total 3241 filler insts added - prefix FILLER (CPU: 0:00:00.0).
+For 3241 new insts, <CMD> reportCongestion -overflow -hotSpot > ./FSM_chip_postFill_congestion.rpt
+Usage: (0.0%H 0.0%V) = (0.000e+00um 0.000e+00um) = (0 0)
+Overflow: 0 = 0 (0.00% H) + 0 (0.00% V)
+
+Congestion distribution:
+
+Remain	cntH		cntV
+--------------------------------------
+--------------------------------------
+  1:	57	 0.66%	50	 0.61%
+  2:	177	 2.03%	14	 0.17%
+  3:	88	 1.01%	0	 0.00%
+  4:	10	 0.11%	0	 0.00%
+  5:	8367	96.18%	8187	99.22%
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+<CMD> reportGateCount -hinst FSM_chip -level 10 -outfile ./FSM_chip_gatecount.rpt
+Module FSM_chip not found, change target module to FSM_chip
+Gate area 9.4080 um^2
+<CMD> reportCongestion -overflow -hotSpot > ./FSM_chip_postOpt_congestion.rpt
+Usage: (0.0%H 0.0%V) = (0.000e+00um 0.000e+00um) = (0 0)
+Overflow: 0 = 0 (0.00% H) + 0 (0.00% V)
+
+Congestion distribution:
+
+Remain	cntH		cntV
+--------------------------------------
+--------------------------------------
+  1:	57	 0.66%	50	 0.61%
+  2:	177	 2.03%	14	 0.17%
+  3:	88	 1.01%	0	 0.00%
+  4:	10	 0.11%	0	 0.00%
+  5:	8367	96.18%	8187	99.22%
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |          0.00 |          0.00 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 0.00, normalized total congestion hotspot area = 0.00 (area is in unit of 4 std-cell row bins)
+<CMD> saveDesign ./FSM_chip_postRoute_timing.enc
+The in-memory database contained RC information but was not saved. To save 
+the RC information, use saveDesign's -rc option. Note: Saving RC information can be quite large, 
+so it should only be saved when it is really desired.
+#% Begin save design ... (date=07/09 16:32:22, mem=1669.0M)
+% Begin Save ccopt configuration ... (date=07/09 16:32:22, mem=1669.0M)
+% End Save ccopt configuration ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1669.7M, current mem=1669.7M)
+% Begin Save netlist data ... (date=07/09 16:32:23, mem=1669.7M)
+Writing Binary DB to ./FSM_chip_postRoute_timing.enc.dat/FSM_chip.v.bin in single-threaded mode...
+% End Save netlist data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1669.9M, current mem=1669.9M)
+Saving symbol-table file ...
+Saving congestion map file ./FSM_chip_postRoute_timing.enc.dat/FSM_chip.route.congmap.gz ...
+% Begin Save AAE data ... (date=07/09 16:32:23, mem=1669.9M)
+Saving AAE Data ...
+% End Save AAE data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1669.9M, current mem=1669.9M)
+Saving preference file ./FSM_chip_postRoute_timing.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=07/09 16:32:23, mem=1670.4M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1670.4M, current mem=1670.4M)
+Saving PG file ./FSM_chip_postRoute_timing.enc.dat/FSM_chip.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:32:23 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1866.5M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=07/09 16:32:23, mem=1670.4M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1670.4M, current mem=1670.4M)
+% Begin Save routing data ... (date=07/09 16:32:23, mem=1670.4M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1866.5M) ***
+% End Save routing data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1670.6M, current mem=1670.6M)
+Saving property file ./FSM_chip_postRoute_timing.enc.dat/FSM_chip.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1869.5M) ***
+#Saving pin access data to file ./FSM_chip_postRoute_timing.enc.dat/FSM_chip.apa ...
+#
+% Begin Save power constraints data ... (date=07/09 16:32:23, mem=1670.6M)
+% End Save power constraints data ... (date=07/09 16:32:23, total cpu=0:00:00.0, real=0:00:00.0, peak res=1670.6M, current mem=1670.6M)
+default_rc_corner
+Generated self-contained design FSM_chip_postRoute_timing.enc.dat
+#% End save design ... (date=07/09 16:32:23, total cpu=0:00:00.3, real=0:00:01.0, peak res=1671.1M, current mem=1671.1M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> saveNetlist -includePowerGround ./FSM_chip_postRoute_withPG.v
+Writing Netlist "./FSM_chip_postRoute_withPG.v" ...
+Pwr name (VDD_CORE).
+Pwr name (VDDO_CORE).
+Gnd name (VSS_CORE).
+Gnd name (VSSO_CORE).
+2 Pwr names and 2 Gnd names.
+<CMD> saveNetlist ./FSM_chip_postRoute_withoutPG.v
+Writing Netlist "./FSM_chip_postRoute_withoutPG.v" ...
+<CMD> write_sdf -version 2.1 -edges noedge -recrem split -setuphold merge_when_paired ./${init_top_cell}_postRoute_with_pad_delay.sdf
+**WARN: (SDF-808):	The software is currently operating in a high performance mode which optimizes the handling of multiple timing arcs between input and output pin pairs. With the current settings, the SDF file generated will contain the same delay information for all of these arcs. To have the SDF recalculated with explicit pin pair data, you should use the option '-recompute_delay_calc'. This setting is recommended for generating SDF for functional  simulation applications.
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+Starting SI iteration 1 using Infinite Timing Windows
+#################################################################################
+# Design Stage: PostRoute
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+AAE_INFO: 1 threads acquired from CTE.
+Start delay calculation (fullDC) (1 T). (MEM=1891.84)
+*** Calculating scaling factor for max_timing libraries using the default operating condition of each library.
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  87.0 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  87.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1933.59 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1933.59 CPU=0:00:00.0 REAL=0:00:00.0)
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1957.6M)
+Add other clocks and setupCteToAAEClockMapping during iter 1
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1957.6M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=1904.8)
+Glitch Analysis: View worst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View worst -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Glitch Analysis: View best -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View best -- Total Number of Nets Analyzed = 19. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=1955.1 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=1955.1 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> rcOut -spef ./FSM_chip_postRoute.spef
+RC Out has the following PVT Info:
+   RC-typical 
+Dumping Spef file.....
+Printing D_NET...
+RC Out from RCDB Completed (CPU Time= 0:00:00.0  MEM= 1969.1M)
+<CMD> streamOut FSM_chip_route.gds -mapFile ../../library/gds2_fe_6l_copy.map -libName DesignLib -units 1000 -mode ALL
+Parse flat map file...
+Writing GDSII file ...
+	****** db unit per micron = 1000 ******
+	****** output gds2 file unit per micron = 1000 ******
+	****** unit scaling factor = 1 ******
+Output for instance
+Output for bump
+Output for physical terminals
+Output for logical terminals
+Output for regular nets
+Output for special nets and metal fills
+Output for via structure generation total number 30
+Statistics for GDS generated (version 3)
+----------------------------------------
+Stream Out Layer Mapping Information:
+GDS Layer Number          GDS Layer Name
+----------------------------------------
+    40                                M1
+    50                             TOP_M
+    49                             TOP_V
+    48                                M5
+    44                                M3
+    42                                M2
+    46                                M4
+    43                                V3
+    47                                V5
+    41                                V2
+    45                                V4
+
+
+Stream Out Information Processed for GDS version 3:
+Units: 1000 DBU
+
+Object                             Count
+----------------------------------------
+Instances                           3403
+
+Ports/Pins                             0
+
+Nets                                 119
+    metal layer M1                    23
+    metal layer M2                    69
+    metal layer M3                    23
+    metal layer M4                     4
+
+    Via Instances                     73
+
+Special Nets                         182
+    metal layer M1                   166
+    metal layer M4                     2
+    metal layer M5                     7
+    metal layer TOP_M                  7
+
+    Via Instances                    953
+
+Metal Fills                            0
+
+    Via Instances                      0
+
+Metal FillOPCs                         0
+
+    Via Instances                      0
+
+Metal FillDRCs                         0
+
+    Via Instances                      0
+
+Text                                  19
+    metal layer M1                     6
+    metal layer M2                    10
+    metal layer M3                     3
+
+
+Blockages                              0
+
+
+Custom Text                            0
+
+
+Custom Box                             0
+
+Trim Metal                             0
+
+######Streamout is finished!
+<CMD> saveDesign ./FSM_chip_Route.enc
+The in-memory database contained RC information but was not saved. To save 
+the RC information, use saveDesign's -rc option. Note: Saving RC information can be quite large, 
+so it should only be saved when it is really desired.
+#% Begin save design ... (date=07/09 16:32:24, mem=1686.4M)
+% Begin Save ccopt configuration ... (date=07/09 16:32:24, mem=1686.4M)
+% End Save ccopt configuration ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1686.7M, current mem=1686.7M)
+% Begin Save netlist data ... (date=07/09 16:32:24, mem=1686.7M)
+Writing Binary DB to ./FSM_chip_Route.enc.dat/FSM_chip.v.bin in single-threaded mode...
+% End Save netlist data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1686.8M, current mem=1686.8M)
+Saving symbol-table file ...
+Saving congestion map file ./FSM_chip_Route.enc.dat/FSM_chip.route.congmap.gz ...
+% Begin Save AAE data ... (date=07/09 16:32:24, mem=1686.8M)
+Saving AAE Data ...
+% End Save AAE data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1686.8M, current mem=1686.8M)
+Saving preference file ./FSM_chip_Route.enc.dat/gui.pref.tcl ...
+Saving mode setting ...
+Saving global file ...
+% Begin Save floorplan data ... (date=07/09 16:32:24, mem=1687.0M)
+Saving floorplan file ...
+Convert 0 swires and 0 svias from compressed groups
+% End Save floorplan data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1687.0M, current mem=1687.0M)
+Saving PG file ./FSM_chip_Route.enc.dat/FSM_chip.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on Thu Jul  9 16:32:24 2026)
+*** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1902.6M) ***
+Saving Drc markers ...
+... No Drc file written since there is no markers found.
+% Begin Save placement data ... (date=07/09 16:32:24, mem=1687.0M)
+** Saving stdCellPlacement_binary (version# 2) ...
+Save Adaptive View Pruning View Names to Binary file
+% End Save placement data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1687.0M, current mem=1687.0M)
+% Begin Save routing data ... (date=07/09 16:32:24, mem=1687.0M)
+Saving route file ...
+*** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1902.6M) ***
+% End Save routing data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1687.0M, current mem=1687.0M)
+Saving property file ./FSM_chip_Route.enc.dat/FSM_chip.prop
+*** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1905.6M) ***
+#Saving pin access data to file ./FSM_chip_Route.enc.dat/FSM_chip.apa ...
+#
+% Begin Save power constraints data ... (date=07/09 16:32:24, mem=1687.0M)
+% End Save power constraints data ... (date=07/09 16:32:24, total cpu=0:00:00.0, real=0:00:00.0, peak res=1687.0M, current mem=1687.0M)
+default_rc_corner
+Generated self-contained design FSM_chip_Route.enc.dat
+#% End save design ... (date=07/09 16:32:24, total cpu=0:00:00.3, real=0:00:00.0, peak res=1687.3M, current mem=1687.3M)
+*** Message Summary: 0 warning(s), 0 error(s)
+
+<CMD> zoomBox -400.17400 -326.62600 3259.23100 1528.38200
+<CMD> zoomBox -207.08200 -177.76300 2903.41300 1398.99400
+<CMD> fit
+
+*** Memory Usage v#1 (Current mem = 1998.199M, initial mem = 483.883M) ***
+*** Message Summary: 1519 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:35.0, real=0:05:00, mem=1998.2M) ---

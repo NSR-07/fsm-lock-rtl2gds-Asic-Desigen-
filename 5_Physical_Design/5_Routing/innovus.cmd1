@@ -1,0 +1,61 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Jul  9 16:31:38 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+encMessage warning 0
+encMessage debug 0
+is_common_ui_mode
+restoreDesign /home/vlsi/C2S/FSM_R2G/5_Physical_Design/4_ClockTreeSynthesis/FSM_chip_CTS.enc.dat FSM_chip
+setDrawView fplan
+encMessage warning 1
+encMessage debug 0
+setNanoRouteMode -routeWithTimingDriven true -routeTdrEffort 0 -routeWithSiDriven true -routeInsertAntennaDiode true -routeAntennaCellName adiode
+routeDesign -globalDetail
+reportCongestion -overflow -hotSpot > ./FSM_chip_postRoute_congestion.rpt
+clearDrc
+is_common_ui_mode
+reportCongestion -hotspot > userDrawHotSpots.txt
+saveDesign ./FSM_chip_detailedRoute.enc
+setUsefulSkewMode -maxSkew false -noBoundary false -useCells {dl03d2 buffd1 bufbd2 buffd7 dl01d1 bufbd1 bufbd3 dl01d2 bufbd4 dl02d4 dl04d4 buffd4 bufbdk bufbda bufbd3 dl01d4 dl02d1 dl04d2 dl03d4 dl02d2 buffda bufbdf dl03d1 buffd2 bufbd7 dl04d1 inv0d4 invbdf invbd7 inv0d0 invbd2 invbd4 inv0d7 inv0d1 invbdk inv0da invbda inv0d2} -maxAllowedDelay 1 -ecoRoute true -macroOnly false
+setOptMode -effort high -powerEffort NONE -leakageToDynamicRatio 1 -reclaimArea true -simplifyNetlist true -swapPin true -restruct true -deleteInst true -downsizeInst true -setupTargetSlack 0.2 -holdTargetSlack 0.2 -maxDensity 0.95 -drcMargin 0.1 -usefulSkew true -usefulSkewPostRoute true
+report_timing -collection -late
+report_timing -collection -late
+report_timing -collection -late
+report_timing -collection -late
+report_timing -collection -early
+report_timing -collection -early
+report_timing -collection -early
+report_timing -collection -early
+timeDesign -postRoute > ./FSM_chip_postRoute_setup.rpt
+timeDesign -postRoute -hold > ./FSM_chip_postRoute_hold.rpt
+addFiller -doDRC -fitGap -markFixed -cell {feedth feedth3 feedth9} -prefix FILLER
+reportCongestion -overflow -hotSpot > ./FSM_chip_postFill_congestion.rpt
+reportGateCount -hinst FSM_chip -level 10 -outfile ./FSM_chip_gatecount.rpt
+reportCongestion -overflow -hotSpot > ./FSM_chip_postOpt_congestion.rpt
+saveDesign ./FSM_chip_postRoute_timing.enc
+saveNetlist -includePowerGround ./FSM_chip_postRoute_withPG.v
+saveNetlist ./FSM_chip_postRoute_withoutPG.v
+write_sdf -version 2.1 -edges noedge -recrem split -setuphold merge_when_paired ./${init_top_cell}_postRoute_with_pad_delay.sdf
+rcOut -spef ./FSM_chip_postRoute.spef
+streamOut FSM_chip_route.gds -mapFile ../../library/gds2_fe_6l_copy.map -libName DesignLib -units 1000 -mode ALL
+saveDesign ./FSM_chip_Route.enc
+zoomBox -400.17400 -326.62600 3259.23100 1528.38200
+zoomBox -207.08200 -177.76300 2903.41300 1398.99400
+fit

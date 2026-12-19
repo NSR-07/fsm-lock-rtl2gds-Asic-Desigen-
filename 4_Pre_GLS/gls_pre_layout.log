@@ -1,0 +1,88 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Jul 09, 2026 at 14:15:43 IST
+xrun
+	-v ../library/tsl18fs120_scl_ss.v
+	-v ../library/tsl18cio150_max.v
+	FSM_chip_final.v
+	FSM_tb.sv
+	-top FSM_tb
+	-access +rwc
+	-timescale 1ns/1ps
+	-log gls_pre_layout.log
+file: FSM_chip_final.v
+	module worklib.FSM:v
+		errors: 0, warnings: 0
+	module worklib.FSM_chip:v
+		errors: 0, warnings: 0
+file: FSM_tb.sv
+	module worklib.FSM_tb:sv
+		errors: 0, warnings: 0
+file: ../library/tsl18fs120_scl_ss.v
+	module tsl18fs120_scl_ss.nd12d1:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss.inv0d0:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss.oan211d1:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss.nd02d1:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss.an04d1:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss.dfnrq1:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl_ss._HDFF_verplex:v
+		errors: 0, warnings: 0
+	primitive tsl18fs120_scl_ss.DFF_UDP:v
+		errors: 0, warnings: 0
+file: ../library/tsl18cio150_max.v
+	module tsl18cio150_max.pc3o01:v
+		errors: 0, warnings: 0
+	module tsl18cio150_max.pc3d01:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'tsl18cio150_max' ....... Done
+		Caching library 'tsl18fs120_scl_ss' ....... Done
+	Top level design units:
+		FSM_tb
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.FSM_tb:sv <0x5c8b68ca>
+			streams:   6, words: 13532
+		tsl18fs120_scl_ss._HDFF_verplex:v <0x104f6a28>
+			streams:   0, words:     0
+		tsl18fs120_scl_ss.dfnrq1:v <0x692540ee>
+			streams:   1, words:   212
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                  20      12
+		UDPs:                      3       1
+		Primitives:               22       5
+		Timing outputs:           18       7
+		Registers:                 9       6
+		Scalar wires:             27       -
+		Always blocks:             1       1
+		Initial blocks:            2       2
+		Pseudo assignments:        6       4
+		Timing checks:            60       -
+		Delayed tcheck signals:   18      10
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: worklib.FSM_tb:sv
+Loading snapshot worklib.FSM_tb:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+
+===== Test Case 1: Incorrect Sequence (1100) =====
+
+===== Test Case 2: Correct Sequence (1011) =====
+
+===== Functional Simulation Completed Successfully =====
+Simulation complete via $finish(1) at time 330 NS + 0
+./FSM_tb.sv:75         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Jul 09, 2026 at 14:15:47 IST  (total: 00:00:04)

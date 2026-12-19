@@ -1,0 +1,72 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Jul  9 15:02:20 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+getVersion
+getVersion
+win
+set init_design_netlisttype Verilog
+set init_verilog ./FSM_chip_final.v
+set init_top_cell FSM_chip
+set init_lef_file {
+	../../library/tsl180l6.lef 
+	../../library/tsl18fs120_scl.lef 
+	../../library/tsl18cio150_6lm.lef}
+set init_io_file ./FSM_chip.io
+set init_mmmc_file ./FSM_chip.view
+set init_gnd_net {VSS_CORE VSSO_CORE}
+set init_pwr_net {VDD_CORE VDDO_CORE}
+set floorplan_default_site CoreSite
+save_global FSM_chip_chip.globals
+setDesignMode -process 180
+init_design
+checkUnique -verbose
+check_timing -verbose
+checkDesign -all > ./FSM_chip_design.rpt
+reportGateCount -hinst FSM_chip -level 10 -outfile ./FSM_chip_gatecount.rpt
+reportNetStat > ./FSM_chip_netcount.rpt
+saveDesign ./FSM_chip_importdesign.enc
+setPreference ConstraintUserYGrid 0.005
+setPreference ConstraintUserXGrid 0.005
+setFPlanMode -snapCoreGrid userDefine -user_define_grid {0 0 0.005 0.005}
+floorPlan -site CoreSite -d 1000 1000 100 100 100 100
+add_tracks -honor_pitch
+checkFPlan -outFile ./FSM_chip_floorplan.rpt
+saveDesign ./FSM_chip_floorplan.enc
+addIoFiller -prefix FILLER -cell {pfeed30000 pfeed10000 pfeed02000 pfeed01000 pfeed00540 pfeed00120 pfeed00040}
+addIoFiller -fillAnyGap -prefix FILLER -cell pfeed00010
+verify_drc > ./FSM_chip.drc.rpt
+verifyConnectivity -type all -connLoop -error 10000 -warning 5000
+timeDesign -prePlace -outDir ./FSM_chip_timing.rpt
+saveDesign ./FSM_chip_fp_filler.enc
+zoomBox -575.42400 -241.41600 815.15000 1003.44500
+zoomBox -112.41700 -33.16700 741.56900 731.33300
+zoomBox -575.42400 -241.41600 815.15100 1003.44500
+zoomBox -1322.57100 -604.25300 941.74800 1422.79600
+gui_select -rect {525.79300 831.08500 473.06600 836.94400}
+zoomBox -2707.99200 -1305.50400 979.07500 1995.20800
+zoomBox -1417.76600 -596.89200 846.55500 1430.15900
+zoomBox -489.01500 -68.21700 692.97700 989.91800
+zoomBox -1121.21000 -418.90300 803.46700 1304.09400
+zoomBox -1768.64000 -792.23000 895.27300 1592.54100
+zoomBox -3906.98900 -2021.94100 1196.23500 2546.53400
+zoomBox -8032.90200 -4358.36300 1743.27300 4393.40000
+zoomBox -2974.12700 -1707.87000 1363.61400 2175.33400
+zoomBox -975.30200 -693.96400 1289.02700 1333.09400
+zoomBox -132.07400 -266.69900 1258.50900 978.17000
+zoomBox -975.30600 -692.83600 1289.02800 1334.22600
+zoomBox -647.52000 -525.42800 1277.16400 1197.57500

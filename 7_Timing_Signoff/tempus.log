@@ -1,0 +1,558 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v22.11-s001_1, built Fri Sep 16 15:45:21 PDT 2022
+Options:	
+Date:		Thu Jul  9 16:37:37 2026
+Host:		c2slab.daiict.ac.in (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (12cores*20cpus*12th Gen Intel(R) Core(TM) i7-12700 25600KB)
+OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+License:
+		[16:37:37.193497] Configured Lic search path (21.01-s002): 5281@14.139.1.126
+
+		tpsxl	Tempus Timing Signoff Solution XL	22.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (31 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_87819_OdqDIy'.
+<CMD> set_design_mode -process 180
+##  Process: 180           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+<CMD> set_table_style -no_frame_fix_width -nosplit
+<CMD> read_lib -min {../library/tsl18fs120_scl_ff.lib  ../library/tsl18cio150_min.lib} -max {../library/tsl18fs120_scl_ss.lib  ../library/tsl18cio150_max.lib}
+<CMD> read_lib -lef {../library/tsl180l6.lef  ../library/tsl18fs120_scl.lef  ../library/tsl18cio150_6lm.lef}
+<CMD> read_verilog ../5_Physical_Design/5_Routing/FSM_chip_postRoute_withPG.v
+<CMD> set_top_module FSM_chip
+#% Begin Load MMMC data ... (date=07/09 16:38:57, mem=1252.2M)
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=07/09 16:38:57, total cpu=0:00:00.0, real=0:00:00.0, peak res=1253.5M, current mem=1253.5M)
+default_emulate_early_rc_corner default_emulate_late_rc_corner default_emulate_rc_corner
+
+Loading LEF file ../library/tsl180l6.lef ...
+
+Loading LEF file ../library/tsl18fs120_scl.lef ...
+Set DBUPerIGU to M2 pitch 560.
+
+Loading LEF file ../library/tsl18cio150_6lm.lef ...
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'apc3d01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03ed' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b21eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b25eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3d00' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+**WARN: (EMS-62):	Message <IMPLF-200> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from .ssv_emulate_view_definition_87819.tcl
+Reading default_emulate_libset_max timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib' ...
+Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 104953)
+Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 157476)
+Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ss.lib, Line 288762)
+Read 534 cells in library 'tsl18fs120_scl_ss' 
+Reading default_emulate_libset_max timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18cio150_max.lib' ...
+Read 93 cells in library 'tsl18cio150_max' 
+Reading default_emulate_libset_min timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib' ...
+Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 104965)
+Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 157496)
+Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /home/vlsi/C2S/FSM_R2G/library/tsl18fs120_scl_ff.lib, Line 288805)
+Read 534 cells in library 'tsl18fs120_scl_ff' 
+Reading default_emulate_libset_min timing library '/home/vlsi/C2S/FSM_R2G/library/tsl18cio150_min.lib' ...
+Read 93 cells in library 'tsl18cio150_min' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=59.8M, fe_cpu=0.25min, fe_real=1.35min, fe_mem=1428.7M) ***
+#% Begin Load netlist data ... (date=07/09 16:38:58, mem=1319.3M)
+*** Begin netlist parsing (mem=1428.7M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'or04d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'or04d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'an02d1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'an02d1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'nd02da' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'nd02da' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'dl03d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'dl03d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'invtd7' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'invtd7' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'slnht2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'slnht2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'nr03d7' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'nr03d7' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Pin 'VDD' of cell 'pvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDDC' of cell 'pvdc' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VDDO' of cell 'pvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'pv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSS' of cell 'pv0f' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSSC' of cell 'pv0c' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'VSSO' of cell 'pv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVDD' of cell 'apvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVDDO' of cell 'apvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVSS' of cell 'apv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Pin 'AVSSO' of cell 'apv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+Reading verilog netlist '../5_Physical_Design/5_Routing/FSM_chip_postRoute_withPG.v'
+
+*** Memory Usage v#1 (Current mem = 1582.668M, initial mem = 618.461M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1582.7M) ***
+#% End Load netlist data ... (date=07/09 16:38:58, total cpu=0:00:00.2, real=0:00:00.0, peak res=1426.9M, current mem=1418.4M)
+Set top cell to FSM_chip.
+Starting consistency checks on late and early library sets of delay corner 'default_emulate_delay_corner'
+late library set: default_emulate_libset_max
+early library set: default_emulate_libset_min
+Completed consistency checks. Status: Successful
+Starting consistency checks on late and early library sets of delay corner 'default_emulate_delay_corner'
+late library set: default_emulate_libset_max
+early library set: default_emulate_libset_min
+Completed consistency checks. Status: Successful
+Building hierarchical netlist for Cell FSM_chip ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 1286 modules.
+** info: there are 12 stdCell insts.
+** info: there are 8 Pad insts.
+
+*** Memory Usage v#1 (Current mem = 1932.113M, initial mem = 618.461M) ***
+Initializing I/O assignment ...
+Adjusting Core to Left to: 0.3200. Core to Bottom to: 0.3200.
+**WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 0 (derived)
+Vertical Layer M2 offset = 280 (derived)
+Start create_tracks
+Generated pitch 0.56 in M5 is different from 0.84 defined in technology file in preferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Pre-connect netlist-defined P/G connections...
+/dev/null
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: default_emulate_view
+    RC-Corner Name        : default_emulate_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+Starting consistency checks on late and early library sets of delay corner 'default_emulate_delay_corner'
+late library set: default_emulate_libset_max
+early library set: default_emulate_libset_min
+Completed consistency checks. Status: Successful
+Reading timing constraints file '/dev/null' ...
+Current (total cpu=0:00:15.8, real=0:01:22, peak res=2045.9M, current mem=2045.9M)
+Total number of combinational cells: 321
+Total number of sequential cells: 203
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: bufbd7 buffd2 bufbdf buffda buffd3 bufbda buffd4 bufbd4 bufbd1 bufbd3 buffd7 buffd1 bufbd2
+Total number of usable buffers: 13
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: inv0d2 inv0da invbda invbdk inv0d1 inv0d7 invbd4 inv0d0 invbd2 inv0d4 invbd7 invbdf
+Total number of usable inverters: 12
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: dl04d1 dl03d1 dl02d2 dl03d4 dl04d2 dl02d1 dl01d4 bufbdk dl04d4 dl02d4 dl01d2 dl01d1 dl03d2
+Total number of identified usable delay cells: 13
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+default_emulate_constraint_mode
+**ERROR: (IMPSYC-6383):	Module dl02d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module dl02d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module dfnrq1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module dfnrq1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module an04d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module an04d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module oan211d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module oan211d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module nd12d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module nd12d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module nd02d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module nd02d1 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module inv0d0 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module inv0d0 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pc3d01 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pc3d01 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pc3o01 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pc3o01 is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pvdi is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**ERROR: (IMPSYC-6383):	Module pvdi is defined both in the timing library and in netlist. This can cause issues in the flow later. Fix the design data inputs to have only one definition for this module.
+**WARN: (EMS-62):	Message <IMPSYC-6383> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: default_emulate_view
+    RC-Corner Name        : default_emulate_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: default_emulate_view
+    RC-Corner Name        : default_emulate_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: default_emulate_view
+    RC-Corner Name        : default_emulate_rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+default_emulate_libset_max default_emulate_libset_min
+<CMD> read_spef ../5_Physical_Design/5_Routing/FSM_chip_postRoute.spef
+
+SPEF files for RC Corner default_emulate_rc_corner:
+Top-level spef file '../5_Physical_Design/5_Routing/FSM_chip_postRoute.spef'.
+Start spef parsing (MEM=2323.11).
+SPEF file ../5_Physical_Design/5_Routing/FSM_chip_postRoute.spef.
+Number of Resistors     : 198
+Number of Ground Caps   : 206
+Number of Coupling Caps : 16
+
+End spef parsing (MEM=2334.11 CPU=0:00:00.1 REAL=0:00:00.0).
+<CMD> read_sdc ../5_Physical_Design/5_Routing/FSM_chip_postRoute.sdc
+Current (total cpu=0:00:16.1, real=0:01:22, peak res=2079.2M, current mem=2043.4M)
+FSM_chip
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.0, real=0:00:00.0, peak res=2048.8M, current mem=2048.8M)
+Current (total cpu=0:00:16.2, real=0:01:22, peak res=2079.2M, current mem=2048.8M)
+<CMD> set_analysis_mode -analysisType onChipVariation
+default_emulate_constraint_mode
+<CMD> set_analysis_mode -cppr true
+**WARN: (IMPTCM-70):	Option "-cppr true" for command set_analysis_mode is obsolete and has been replaced by "-cppr both". The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, update your script to use "-cppr both".
+default_emulate_constraint_mode
+<CMD> set_delay_cal_mode -siAware true
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+<CMD> set_si_mode -enable_delay_report true
+<CMD> set_si_mode -enable_glitch_report true
+<CMD> set_si_mode -enable_glitch_propagation true
+<CMD> update_timing -full
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE DB initialization (MEM=2357.5 CPU=0:00:00.0 REAL=0:00:00.0) 
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2381.78)
+/dev/null
+/dev/null
+End delay calculation. (MEM=2522.27 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2522.27 CPU=0:00:00.0 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (1 T). (MEM=2522.27)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2637.06 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2637.06 CPU=0:00:00.1 REAL=0:00:00.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_87819_OdqDIy/.AAE_Y0TVOd/.AAE_87819/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2653.1M)
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2653.1M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2575.06)
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2658.82 CPU=0:00:00.0 REAL=0:00:00.0)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2663.34 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation. (MEM=2663.34 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2663.34 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> report_timing
+Path 1: MET Setup Check with Pin u_FSM/present_state_reg[1]/CP 
+Endpoint:   u_FSM/present_state_reg[1]/D (v) checked with  leading edge of 'clk_pad'
+Beginpoint: rst_pad                      (v) triggered by  leading edge of 'clk_pad'
+Path Groups: {clk_pad}
+Other End Arrival Time          0.346
+- Setup                         0.210
++ Phase Shift                  20.000
++ CPPR Adjustment               0.500
+- Uncertainty                   0.500
+= Required Time                20.136
+- Arrival Time                 14.540
+= Slack Time                    5.596
+     Clock Rise Edge                      0.000
+     + Input Delay                       11.000
+     + Source Insertion Delay             1.250
+     = Beginpoint Arrival Time           12.250
+      ------------------------------------------------------------------------------
+      Instance                    Arc             Cell      Delay  Arrival  Required  
+                                                                   Time     Time  
+      ------------------------------------------------------------------------------
+      -                           rst_pad v       -         -      12.250   17.846  
+      u_pad_rst                   PAD v -> CIN v  pc3d01    1.718  13.968   19.564  
+      u_FSM/g191                  I v -> ZN ^     inv0d0    0.493  14.462   20.057  
+      u_FSM/g186__5107            A ^ -> ZN v     oan211d1  0.078  14.540   20.136  
+      u_FSM/present_state_reg[1]  D v             dfnrq1    0.000  14.540   20.136  
+      ------------------------------------------------------------------------------
+
+<CMD> report_timing -late
+Path 1: MET Setup Check with Pin u_FSM/present_state_reg[1]/CP 
+Endpoint:   u_FSM/present_state_reg[1]/D (v) checked with  leading edge of 'clk_pad'
+Beginpoint: rst_pad                      (v) triggered by  leading edge of 'clk_pad'
+Path Groups: {clk_pad}
+Other End Arrival Time          0.346
+- Setup                         0.210
++ Phase Shift                  20.000
++ CPPR Adjustment               0.500
+- Uncertainty                   0.500
+= Required Time                20.136
+- Arrival Time                 14.540
+= Slack Time                    5.596
+     Clock Rise Edge                      0.000
+     + Input Delay                       11.000
+     + Source Insertion Delay             1.250
+     = Beginpoint Arrival Time           12.250
+      ------------------------------------------------------------------------------
+      Instance                    Arc             Cell      Delay  Arrival  Required  
+                                                                   Time     Time  
+      ------------------------------------------------------------------------------
+      -                           rst_pad v       -         -      12.250   17.846  
+      u_pad_rst                   PAD v -> CIN v  pc3d01    1.718  13.968   19.564  
+      u_FSM/g191                  I v -> ZN ^     inv0d0    0.493  14.462   20.057  
+      u_FSM/g186__5107            A ^ -> ZN v     oan211d1  0.078  14.540   20.136  
+      u_FSM/present_state_reg[1]  D v             dfnrq1    0.000  14.540   20.136  
+      ------------------------------------------------------------------------------
+
+<CMD> report_timing -early
+Path 1: MET Hold Check with Pin u_FSM/present_state_reg[0]/CP 
+Endpoint:   u_FSM/present_state_reg[0]/D (v) checked with  leading edge of 'clk_pad'
+Beginpoint: u_FSM/present_state_reg[0]/Q (^) triggered by  leading edge of 'clk_pad'
+Path Groups: {clk_pad}
+Other End Arrival Time          1.250
++ Hold                          0.005
++ Phase Shift                   0.000
+- CPPR Adjustment               0.904
++ Uncertainty                   0.500
+= Required Time                 0.851
+  Arrival Time                  1.168
+  Slack Time                    0.317
+     Clock Rise Edge                 0.000
+     + Clock Network Latency (Prop)  0.346
+     = Beginpoint Arrival Time       0.346
+      -------------------------------------------------------------------------------
+      Instance                       Arc           Cell      Delay  Arrival  Required  
+                                                                    Time     Time  
+      -------------------------------------------------------------------------------
+      u_FSM/present_state_reg[0]     CP ^          -         -      0.346    0.030  
+      u_FSM/present_state_reg[0]     CP ^ -> Q ^   dfnrq1    0.165  0.511    0.194  
+      u_FSM/FE_PHC0_present_state_0  I ^ -> Z ^    dl02d1    0.615  1.126    0.810  
+      u_FSM/g187__6260               C2 ^ -> ZN v  oan211d1  0.042  1.168    0.851  
+      u_FSM/present_state_reg[0]     D v           dfnrq1    0.000  1.168    0.851  
+      -------------------------------------------------------------------------------
+
+<CMD> write_sdf -version 2.1 -edges noedge -recrem split -setuphold merge_when_paired \
+          -recompute_parallel_arcs FSM_postTiming.sdf
+*Info: outputing delay to SDF file "FSM_postTiming.sdf".
+**WARN: (TCLCMD-1465):	The write_sdf option -recompute_parallel_arcs has been deprecated and replaced by the -recompute_delay_calc option. It will continue to function in this release, but you should update your scripts to use the new option. Refer to the command reference for additional information on the new option.
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2663.34)
+End delay calculation. (MEM=2663.34 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2663.34 CPU=0:00:00.0 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (1 T). (MEM=2663.34)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2663.34 CPU=0:00:00.1 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2663.34 CPU=0:00:00.1 REAL=0:00:00.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_87819_OdqDIy/.AAE_Y0TVOd/.AAE_87819/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2695.3M)
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2695.3M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2600.34)
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation. (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> check_design -type timing -out_file reports/check_design.rpt
+Begin: Design checking
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 2678.4M)
+
+**INFO: Identified 0 error(s) and 0 warning(s) during 'check_design -type {timing}'.
+        The details of the error(s) and warning(s) can be found in report 'reports/check_design.rpt'
+End: Design checking
+<CMD> check_timing -verbose                > ${reportDir}/check_timing.rpt
+AAE_INFO: opIsDesignInPostRouteState() is 0
+AAE_INFO: resetNetProps viewIdx 0 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: FSM_chip
+# Design Mode: 180nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2686.65)
+End delay calculation. (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (1 T). (MEM=2686.65)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  82.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2686.65 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2686.65 CPU=0:00:00.1 REAL=0:00:00.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_87819_OdqDIy/.AAE_Y0TVOd/.AAE_87819/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2718.7M)
+Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2718.7M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (1 T). (MEM=2621.65)
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View default_emulate_view -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2708.41 CPU=0:00:00.0 REAL=0:00:00.0)
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  4.3 percent of the nets selected for SI analysis
+Total number of fetched objects 19
+AAE_INFO-618: Total number of nets in the design is 23,  0.0 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2712.93 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation. (MEM=2712.93 CPU=0:00:00.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2712.93 CPU=0:00:00.0 REAL=0:00:00.0)
+<CMD> report_annotated_parasitics > reports/annotated.rpt
+<CMD> report_analysis_coverage             > ${reportDir}/coverage.rpt
+<CMD> report_clocks                        > ${reportDir}/clocks.rpt
+<CMD> report_case_analysis                 > ${reportDir}/case_analysis.rpt
+<CMD> report_inactive_arcs                 > ${reportDir}/inactive_arcs.rpt
+<CMD> report_constraint -all_violators > reports/allviol.rpt
+<CMD> report_analysis_summary              > ${reportDir}/analysis_summary.rpt
+<CMD> report_timing -path_type summary_slack_only -late -max_paths 5 \
+                                     > ${reportDir}/start_end_slack.rpt
+<CMD> report_timing -late  -max_paths 50 -nworst 1 -path_group clk \
+                                     > ${reportDir}/ext_clk_setup.rpt
+**WARN: (TA-201):	The software could not find a defined path group matching the name 'clk'. You can use the report_path_groups or get_path_groups commands to see the currently defined path groups.
+<CMD> report_timing -early -max_paths 50 -nworst 1 -path_group clk \
+                                     > ${reportDir}/ext_clk_hold.rpt
+**WARN: (TA-201):	The software could not find a defined path group matching the name 'clk'. You can use the report_path_groups or get_path_groups commands to see the currently defined path groups.
+<CMD> report_timing -path_type end_slack_only                              \
+                                     > ${reportDir}/setup_1.rpt
+<CMD> report_timing -path_type end_slack_only -early                       \
+                                     > ${reportDir}/hold_1.rpt
+<CMD> report_timing -late  -max_paths 100  > ${reportDir}/setup_100.rpt
+<CMD> report_timing -early -max_paths 100  > ${reportDir}/hold_100.rpt
+Loading  (FSM_chip)
+Traverse HInst (FSM_chip)

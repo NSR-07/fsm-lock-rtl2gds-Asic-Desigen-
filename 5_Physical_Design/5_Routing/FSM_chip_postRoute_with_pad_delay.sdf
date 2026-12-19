@@ -1,0 +1,239 @@
+(DELAYFILE
+  (SDFVERSION "2.1")
+  (DESIGN "FSM_chip")
+  (DATE "Thu Jul  9 16:32:23 2026")
+  (VENDOR "Cadence Design Systems, Inc.")
+  (PROGRAM "Innovus")
+  (VERSION "v21.15-s110_1 ((64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64))")
+  (DIVIDER /)
+  (VOLTAGE 1.620000::1.620000)
+  (PROCESS "1.000000::1.000000")
+  (TEMPERATURE 125.000000::125.000000)
+  (TIMESCALE 1.0 ns)
+
+  (CELL
+    (CELLTYPE  "FSM_chip")
+    (INSTANCE)
+      (DELAY
+	(ABSOLUTE
+	(INTERCONNECT clk_pad u_pad_clk/PAD  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT rst_pad u_pad_rst/PAD  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT din_pad u_pad_din/PAD  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_pad_unlock/PAD unlock_pad  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_pad_clk/CIN u_FSM/unlock_reg/CP  (0.002::0.002) (0.002::0.002))
+	(INTERCONNECT u_pad_clk/CIN u_FSM/present_state_reg\[1\]/CP  (0.002::0.002) (0.002::0.002))
+	(INTERCONNECT u_pad_clk/CIN u_FSM/present_state_reg\[0\]/CP  (0.002::0.002) (0.002::0.002))
+	(INTERCONNECT u_pad_din/CIN u_FSM/g160__2398/A1  (0.004::0.004) (0.004::0.004))
+	(INTERCONNECT u_pad_din/CIN u_FSM/g186__5107/C1  (0.004::0.004) (0.004::0.004))
+	(INTERCONNECT u_pad_din/CIN u_FSM/g189__8428/A1  (0.004::0.004) (0.004::0.004))
+	(INTERCONNECT u_pad_din/CIN u_FSM/g190/I  (0.004::0.004) (0.004::0.004))
+	(INTERCONNECT u_pad_rst/CIN u_FSM/g160__2398/A2  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT u_pad_rst/CIN u_FSM/g191/I  (0.001::0.001) (0.001::0.001))
+	(INTERCONNECT u_FSM/unlock_reg/Q u_pad_unlock/I  (0.019::0.019) (0.019::0.019))
+	(INTERCONNECT u_FSM/FE_PHC1_present_state_1/Z u_FSM/g160__2398/A3  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/FE_PHC1_present_state_1/Z u_FSM/g188__4319/A1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/FE_PHC1_present_state_1/Z u_FSM/g189__8428/A2  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/FE_PHC0_present_state_0/Z u_FSM/g160__2398/A4  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/FE_PHC0_present_state_0/Z u_FSM/g187__6260/C2  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/FE_PHC0_present_state_0/Z u_FSM/g188__4319/A2  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/present_state_reg\[1\]/Q u_FSM/FE_PHC1_present_state_1/I  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/present_state_reg\[0\]/Q u_FSM/FE_PHC0_present_state_0/I  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g191/ZN u_FSM/g186__5107/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g191/ZN u_FSM/g187__6260/A  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g190/ZN u_FSM/g187__6260/C1  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g189__8428/ZN u_FSM/g186__5107/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g189__8428/ZN u_FSM/g187__6260/B  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g188__4319/ZN u_FSM/g186__5107/C2  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g187__6260/ZN u_FSM/present_state_reg\[0\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g186__5107/ZN u_FSM/present_state_reg\[1\]/D  (0.000::0.000) (0.000::0.000))
+	(INTERCONNECT u_FSM/g160__2398/Z u_FSM/unlock_reg/D  (0.000::0.000) (0.000::0.000))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "dl02d1")
+    (INSTANCE  u_FSM/FE_PHC1_present_state_1)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH I Z  (1.345::1.345) (1.266::1.266))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "dl02d1")
+    (INSTANCE  u_FSM/FE_PHC0_present_state_0)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH I Z  (1.375::1.375) (1.311::1.311))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "dfnrq1")
+    (INSTANCE  u_FSM/unlock_reg)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH CP Q  (1.227::1.227) (1.069::1.069))
+	)
+      )
+      (TIMINGCHECK
+	(SETUPHOLD D  (posedge CP)  (0.165::0.165) (-0.045::-0.045))
+	(WIDTH (posedge CP) (0.185::0.185))
+	(WIDTH (negedge CP) (0.346::0.346))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "an04d1")
+    (INSTANCE  u_FSM/g160__2398)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A1 Z  (0.270::0.270) (0.319::0.319))
+	(IOPATH A2 Z  (0.281::0.281) (0.331::0.331))
+	(IOPATH A3 Z  (0.288::0.288) (0.325::0.325))
+	(IOPATH A4 Z  (0.301::0.301) (0.366::0.366))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "dfnrq1")
+    (INSTANCE  u_FSM/present_state_reg\[1\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH CP Q  (0.462::0.462) (0.628::0.628))
+	)
+      )
+      (TIMINGCHECK
+	(SETUPHOLD D  (posedge CP)  (0.180::0.180) (-0.053::-0.053))
+	(WIDTH (posedge CP) (0.185::0.185))
+	(WIDTH (negedge CP) (0.346::0.346))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "dfnrq1")
+    (INSTANCE  u_FSM/present_state_reg\[0\])
+      (DELAY
+	(ABSOLUTE
+	(IOPATH CP Q  (0.455::0.455) (0.621::0.621))
+	)
+      )
+      (TIMINGCHECK
+	(SETUPHOLD D  (posedge CP)  (0.179::0.179) (-0.052::-0.052))
+	(WIDTH (posedge CP) (0.185::0.185))
+	(WIDTH (negedge CP) (0.346::0.346))
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "oan211d1")
+    (INSTANCE  u_FSM/g186__5107)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A ZN  (0.163::0.163) (0.078::0.078))
+	(IOPATH B ZN  (0.223::0.223) (0.112::0.112))
+	(IOPATH C1 ZN  (0.452::0.452) (0.124::0.124))
+	(IOPATH C2 ZN  (0.407::0.407) (0.103::0.103))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "oan211d1")
+    (INSTANCE  u_FSM/g187__6260)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A ZN  (0.159::0.159) (0.075::0.075))
+	(IOPATH B ZN  (0.217::0.217) (0.109::0.109))
+	(IOPATH C1 ZN  (0.378::0.378) (0.124::0.124))
+	(IOPATH C2 ZN  (0.445::0.445) (0.118::0.118))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "nd12d1")
+    (INSTANCE  u_FSM/g188__4319)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A1 ZN  (0.192::0.192) (0.239::0.239))
+	(IOPATH A2 ZN  (0.163::0.163) (0.115::0.115))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "nd02d1")
+    (INSTANCE  u_FSM/g189__8428)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH A1 ZN  (0.251::0.251) (0.163::0.163))
+	(IOPATH A2 ZN  (0.217::0.217) (0.144::0.144))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "inv0d0")
+    (INSTANCE  u_FSM/g190)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH I ZN  (0.336::0.336) (0.139::0.139))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "inv0d0")
+    (INSTANCE  u_FSM/g191)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH I ZN  (0.492::0.492) (0.209::0.209))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "pc3d01")
+    (INSTANCE  u_pad_clk)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH PAD CIN  (0.704::0.704) (1.193::1.193))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "pc3d01")
+    (INSTANCE  u_pad_din)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH PAD CIN  (1.178::1.178) (1.760::1.760))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "pc3d01")
+    (INSTANCE  u_pad_rst)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH PAD CIN  (1.148::1.148) (1.719::1.719))
+	)
+      )
+  )
+
+  (CELL
+    (CELLTYPE  "pc3o01")
+    (INSTANCE  u_pad_unlock)
+      (DELAY
+	(ABSOLUTE
+	(IOPATH I PAD  (4.902::4.902) (3.322::3.322))
+	)
+      )
+  )
+)

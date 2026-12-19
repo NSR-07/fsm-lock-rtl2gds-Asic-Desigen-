@@ -1,0 +1,196 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 3.0")
+  (DESIGN      "FSM_chip")
+  (DATE        "Wed Jul 08 17:36:29 IST 2026")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "21.14-s082_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::1.62)
+  (PROCESS     "::1.2")
+  (TEMPERATURE ::125.0)
+  (TIMESCALE   1ps)
+  (CELL
+     (CELLTYPE "dfnrq1")
+     (INSTANCE u_FSM.unlock_reg)
+     (DELAY
+        (ABSOLUTE
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CP Q (::1306) (::1255))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (posedge CP) (::64) (::64))
+        (SETUPHOLD (posedge D) (posedge CP) (::142) (::-92))
+        (WIDTH (posedge CP) (::185.0))
+        (WIDTH (negedge CP) (::346.1))
+     )
+  )
+  (CELL
+     (CELLTYPE "an04d1")
+     (INSTANCE u_FSM.g160__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::0.0))
+          (PORT A2 (::0.0))
+          (PORT A3 (::0.2))
+          (PORT A4 (::0.3))
+          (IOPATH A3 Z (::352) (::330))
+          (IOPATH A4 Z (::363) (::359))
+          (IOPATH A1 Z (::322) (::349))
+          (IOPATH A2 Z (::337) (::368))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "dfnrq1")
+     (INSTANCE u_FSM.present_state_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CP Q (::797) (::966))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (posedge CP) (::87) (::43))
+        (SETUPHOLD (posedge D) (posedge CP) (::205) (::-154))
+        (WIDTH (posedge CP) (::185.0))
+        (WIDTH (negedge CP) (::346.1))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfnrq1")
+     (INSTANCE u_FSM.present_state_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CP Q (::806) (::973))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (posedge CP) (::87) (::43))
+        (SETUPHOLD (posedge D) (posedge CP) (::205) (::-153))
+        (WIDTH (posedge CP) (::185.0))
+        (WIDTH (negedge CP) (::346.1))
+     )
+  )
+  (CELL
+     (CELLTYPE "oan211d1")
+     (INSTANCE u_FSM.g186__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.1))
+          (PORT B (::0.1))
+          (PORT C1 (::0.0))
+          (PORT C2 (::0.0))
+          (IOPATH C1 ZN (::543) (::141))
+          (IOPATH C2 ZN (::504) (::119))
+          (IOPATH A ZN (::210) (::98))
+          (IOPATH B ZN (::285) (::140))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "oan211d1")
+     (INSTANCE u_FSM.g187__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.1))
+          (PORT B (::0.1))
+          (PORT C1 (::0.0))
+          (PORT C2 (::0.3))
+          (IOPATH C1 ZN (::482) (::158))
+          (IOPATH C2 ZN (::516) (::140))
+          (IOPATH A ZN (::210) (::98))
+          (IOPATH B ZN (::285) (::140))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "nd12d1")
+     (INSTANCE u_FSM.g188__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::0.2))
+          (PORT A2 (::0.3))
+          (IOPATH A1 ZN (::221) (::226))
+          (IOPATH A2 ZN (::135) (::125))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "nd02d1")
+     (INSTANCE u_FSM.g189__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::0.0))
+          (PORT A2 (::0.2))
+          (IOPATH A1 ZN (::282) (::187))
+          (IOPATH A2 ZN (::213) (::175))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "inv0d0")
+     (INSTANCE u_FSM.g190)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::0.0))
+          (IOPATH I ZN (::393) (::153))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "inv0d0")
+     (INSTANCE u_FSM.g191)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::0.0))
+          (IOPATH I ZN (::554) (::216))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE u_pad_clk)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::657) (::1112))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE u_pad_din)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::1148) (::1724))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE u_pad_rst)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::1125) (::1690))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o01")
+     (INSTANCE u_pad_unlock)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::0.5))
+          (IOPATH I PAD (::4820) (::3298))
+        )
+     )
+  )
+)

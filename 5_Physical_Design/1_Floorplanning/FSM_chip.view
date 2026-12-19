@@ -1,0 +1,35 @@
+##################################
+## creating Librart sets
+##################################
+create_library_set -name max_timing -timing {../../library/tsl18fs120_scl_ss.lib ../../library/tsl18cio150_max.lib}
+create_library_set -name min_timing -timing {../../library/tsl18fs120_scl_ff.lib ../../library/tsl18cio150_min.lib}
+##################################################
+## Create RC corners
+##################################################
+#create_rc_corner -name rc_worst -T 125 -cap_table {./library_files/SCL_NEW_26092019_basic.CapTbl}
+#create_rc_corner -name rc_best -T -40 -cap_table {./library_files/SCL_NEW_26092019_basic.CapTbl}
+##################################################
+## Create Operating Conditions based on PVT corners
+##################################################
+create_op_cond -name op_cond_worst -P 1 -V 1.62 -T 125 -library_file ../../library/tsl18fs120_scl_ss.lib
+create_op_cond -name op_cond_best -P 1 -V 1.98 -T -40 -library_file ../../library/tsl18fs120_scl_ff.lib
+##################################
+## Create Constraint modes
+##################################
+create_constraint_mode -name constraints -sdc_files {./FSM_chip_final.sdc}
+##################################
+## Create Delay corners
+##################################
+#create_delay_corner -name max_delay -rc_corner {rc_worst} -early_library_set {min_timing} -late_library_set {max_timing} -early_opcond_library {tsl18fs120_scl_ff} -late_opcond_library {tsl18fs120_scl_ss} -early_opcond {op_cond_best} -late_opcond {op_cond_worst}
+#create_delay_corner -name min_delay -rc_corner {rc_best} -early_library_set {min_timing} -late_library_set {max_timing} -early_opcond_library {tsl18fs120_scl_ff} -late_opcond_library {tsl18fs120_scl_ss} -early_opcond {op_cond_best} -late_opcond {op_cond_worst}
+create_delay_corner -name min_delay -library_set {min_timing}
+create_delay_corner -name max_delay -library_set {max_timing}
+##################################
+## Create Analysis View
+##################################
+create_analysis_view -name worst -constraint_mode {constraints} -delay_corner {max_delay}
+create_analysis_view -name best -constraint_mode {constraints} -delay_corner {min_delay}
+##################################
+## Set Analysis View
+##################################
+set_analysis_view -setup {worst} -hold {best}

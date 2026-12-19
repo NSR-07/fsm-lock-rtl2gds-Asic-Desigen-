@@ -1,0 +1,51 @@
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Thu Jul  9 15:27:20 2026
+
+Design Name: FSM_chip
+Database Units: 1000
+Design Boundary: (0.0000, 0.0000) (1000.1600, 1000.1600)
+Error Limit = 10000; Warning Limit = 5000
+Check all nets
+**WARN: (IMPVFC-96):	Instance pin CP of net clk has not been placed. Please make sure instance u_FSM/present_state_reg[0] is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin CP of net clk has not been placed. Please make sure instance u_FSM/present_state_reg[1] is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin CP of net clk has not been placed. Please make sure instance u_FSM/unlock_reg is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin I of net din has not been placed. Please make sure instance u_FSM/g190 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A1 of net din has not been placed. Please make sure instance u_FSM/g189__8428 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin C1 of net din has not been placed. Please make sure instance u_FSM/g186__5107 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A1 of net din has not been placed. Please make sure instance u_FSM/g160__2398 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin I of net rst_n has not been placed. Please make sure instance u_FSM/g191 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A2 of net rst_n has not been placed. Please make sure instance u_FSM/g160__2398 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin Q of net unlock has not been placed. Please make sure instance u_FSM/unlock_reg is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A2 of net u_FSM/present_state[1] has not been placed. Please make sure instance u_FSM/g189__8428 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A1 of net u_FSM/present_state[1] has not been placed. Please make sure instance u_FSM/g188__4319 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin Q of net u_FSM/present_state[1] has not been placed. Please make sure instance u_FSM/present_state_reg[1] is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A3 of net u_FSM/present_state[1] has not been placed. Please make sure instance u_FSM/g160__2398 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A2 of net u_FSM/present_state[0] has not been placed. Please make sure instance u_FSM/g188__4319 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin C2 of net u_FSM/present_state[0] has not been placed. Please make sure instance u_FSM/g187__6260 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin Q of net u_FSM/present_state[0] has not been placed. Please make sure instance u_FSM/present_state_reg[0] is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A4 of net u_FSM/present_state[0] has not been placed. Please make sure instance u_FSM/g160__2398 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin ZN of net u_FSM/n_0 has not been placed. Please make sure instance u_FSM/g191 is placed and rerun verifyConnectivity.
+**WARN: (IMPVFC-96):	Instance pin A of net u_FSM/n_0 has not been placed. Please make sure instance u_FSM/g187__6260 is placed and rerun verifyConnectivity.
+**WARN: (EMS-27):	Message (IMPVFC-96) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Net VDD_CORE: has an unconnected terminal, has special routes with opens.
+Net VDDO_CORE: no routing.
+Net VSS_CORE: has an unconnected terminal, has special routes with opens.
+Net VSSO_CORE: no routing.
+
+Begin Summary 
+    2 Problem(s) (IMPVFC-98): Net has no global routing and no special routing.
+    14 Problem(s) (IMPVFC-96): Terminal(s) are not connected.
+    2 Problem(s) (IMPVFC-200): Special Wires: Pieces of the net are not connected together.
+    18 total info(s) created.
+End Summary
+
+End Time: Thu Jul  9 15:27:20 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 18 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+

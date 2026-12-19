@@ -1,0 +1,229 @@
+######################################################################
+
+# Created by Genus(TM) Synthesis Solution 21.14-s082_1 on Wed Jul 08 17:36:29 IST 2026
+
+# This file contains the Genus script for design:FSM_chip
+
+######################################################################
+
+set_db -quiet information_level 7
+set_db -quiet init_lib_search_path {. ../../library}
+set_db -quiet design_mode_process no_value
+set_db -quiet phys_assume_met_fill 0.0
+set_db -quiet map_placed_for_route_early_global false
+set_db -quiet phys_use_invs_extraction true
+set_db -quiet phys_route_time_out 120.0
+set_db -quiet capacitance_per_unit_length_mmmc {}
+set_db -quiet resistance_per_unit_length_mmmc {}
+set_db -quiet runtime_by_stage {{PBS_Generic-Start 0 92 0.0 4.999506} {to_generic 0 92 0 5} {first_condense 1 93 0 5} {PBS_Generic_Opt-Post 1 93 0.9954919999999996 5.994998} {{PBS_Generic-Postgen HBO Optimizations} 0 93 0.0 5.994998} {PBS_TechMap-Start 0 93 0.0 5.994916} {{PBS_TechMap-Premap HBO Optimizations} 0 93 0.0 5.994916} {second_condense 0 93 0 6} {reify 0 93 0 6} {global_incr_map 0 93 0 6} {{PBS_Techmap-Global Mapping} 0 93 -0.00697300000000034 5.987943} {{PBS_TechMap-Datapath Postmap Operations} 1 94 1.0 6.987943} {{PBS_TechMap-Postmap HBO Optimizations} 0 94 -2.5999999999193335e-5 6.987917} {{PBS_TechMap-Postmap Clock Gating} 0 94 0.0 6.987917} {{PBS_TechMap-Postmap Cleanup} 0 94 -0.0006590000000006313 6.987258} {PBS_Techmap-Post_MBCI 0 94 0.0 6.987258} {incr_opt 0 94 0 6}  {incr_opt 0 94 0 6} }
+set_db -quiet timing_adjust_tns_of_complex_flops false
+set_db -quiet tinfo_tstamp_file .rs_vlsi.tstamp
+set_db -quiet metric_enable true
+set_db -quiet lp_power_analysis_effort high
+set_db -quiet auto_ungroup none
+set_db -quiet flow_metrics_snapshot_uuid ea9af25d-2a02-438c-a591-e7a9044ac217
+set_db -quiet syn_opt_effort low
+set_db -quiet phys_use_segment_parasitics true
+set_db -quiet probabilistic_extraction true
+set_db -quiet ple_correlation_factors {1.9000 2.0000}
+set_db -quiet maximum_interval_of_vias inf
+set_db -quiet layer_aware_buffer true
+set_db -quiet interconnect_mode wireload
+set_db -quiet wireload_mode enclosed
+set_db -quiet lib_cell:default_emulate_libset_max/tsl18fs120_scl_ss/slbhb2 .avoid true
+set_db -quiet lib_cell:default_emulate_libset_max/tsl18fs120_scl_ss/slbhb1 .avoid true
+set_db -quiet lib_cell:default_emulate_libset_max/tsl18fs120_scl_ss/slbhb4 .avoid true
+set_db -quiet wireload_selection wireload_selection:default_emulate_libset_max/tsl18cio150_max/predcaps
+set_db -quiet operating_condition:default_emulate_libset_max/tsl18fs120_scl_ss/tsl18fs120_scl_ss .tree_type balanced_tree
+set_db -quiet operating_condition:default_emulate_libset_max/tsl18fs120_scl_ss/_nominal_ .tree_type balanced_tree
+set_db -quiet operating_condition:default_emulate_libset_max/tsl18cio150_max/tsl18cio150_max .tree_type worst_case_tree
+set_db -quiet operating_condition:default_emulate_libset_max/tsl18cio150_max/_nominal_ .tree_type balanced_tree
+# BEGIN MSV SECTION
+# END MSV SECTION
+define_clock -name clk_pad -domain domain_1 -period 20000.0 -divide_period 1 -rise 0 -divide_rise 1 -fall 1 -divide_fall 2 -remove -design design:FSM_chip port:FSM_chip/clk_pad
+set_db -quiet clock:FSM_chip/clk_pad .slew {2500.0 2500.0 4000.0 4000.0}
+set_db -quiet clock:FSM_chip/clk_pad .clock_source_late_latency {1000.0 1000.0 1250.0 1250.0}
+set_db -quiet clock:FSM_chip/clk_pad .clock_source_early_latency {750.0 750.0 750.0 750.0}
+set_db -quiet clock:FSM_chip/clk_pad .clock_setup_uncertainty {500.0 500.0}
+set_db -quiet clock:FSM_chip/clk_pad .clock_hold_uncertainty {500.0 500.0}
+define_cost_group -design design:FSM_chip -name C2C
+define_cost_group -design design:FSM_chip -name C2O
+define_cost_group -design design:FSM_chip -name I2C
+define_cost_group -design design:FSM_chip -name I2O
+define_cost_group -design design:FSM_chip -name clk_pad
+external_delay -accumulate -input {0.0 no_value 0.0 no_value} -clock clock:FSM_chip/clk_pad -name create_clock_delay_domain_1_clk_pad_R_0 port:FSM_chip/clk_pad
+set_db -quiet external_delay:FSM_chip/create_clock_delay_domain_1_clk_pad_R_0 .clock_network_latency_included true
+external_delay -accumulate -input {no_value 0.0 no_value 0.0} -clock clock:FSM_chip/clk_pad -edge_fall -name create_clock_delay_domain_1_clk_pad_F_0 port:FSM_chip/clk_pad
+set_db -quiet external_delay:FSM_chip/create_clock_delay_domain_1_clk_pad_F_0 .clock_network_latency_included true
+external_delay -accumulate -input {no_value no_value 11000.0 11000.0} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_107 port:FSM_chip/din_pad
+external_delay -accumulate -input {3000.0 3000.0 no_value no_value} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_111 port:FSM_chip/din_pad
+external_delay -accumulate -input {no_value no_value 11000.0 11000.0} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_116 port:FSM_chip/rst_pad
+external_delay -accumulate -input {3000.0 3000.0 no_value no_value} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_120 port:FSM_chip/rst_pad
+external_delay -accumulate -output {no_value no_value 7000.0 7000.0} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_131 port:FSM_chip/unlock_pad
+external_delay -accumulate -output {3000.0 3000.0 no_value no_value} -clock clock:FSM_chip/clk_pad -name constraints_top.sdc_line_135 port:FSM_chip/unlock_pad
+path_group -paths [specify_paths -lenient -to clock:FSM_chip/clk_pad]  -name clk_pad -group cost_group:FSM_chip/clk_pad -user_priority -1047552
+path_group -paths [specify_paths -lenient -from {{inst:FSM_chip/u_FSM/present_state_reg[1]} {inst:FSM_chip/u_FSM/present_state_reg[0]} inst:FSM_chip/u_FSM/unlock_reg} -to {{inst:FSM_chip/u_FSM/present_state_reg[1]} {inst:FSM_chip/u_FSM/present_state_reg[0]} inst:FSM_chip/u_FSM/unlock_reg}]  -name C2C -group cost_group:FSM_chip/C2C
+path_group -paths [specify_paths -lenient -from {{inst:FSM_chip/u_FSM/present_state_reg[1]} {inst:FSM_chip/u_FSM/present_state_reg[0]} inst:FSM_chip/u_FSM/unlock_reg} -to port:FSM_chip/unlock_pad]  -name C2O -group cost_group:FSM_chip/C2O
+path_group -paths [specify_paths -lenient -from {port:FSM_chip/clk_pad port:FSM_chip/rst_pad port:FSM_chip/din_pad} -to {{inst:FSM_chip/u_FSM/present_state_reg[1]} {inst:FSM_chip/u_FSM/present_state_reg[0]} inst:FSM_chip/u_FSM/unlock_reg}]  -name I2C -group cost_group:FSM_chip/I2C
+path_group -paths [specify_paths -lenient -from {port:FSM_chip/clk_pad port:FSM_chip/rst_pad port:FSM_chip/din_pad} -to port:FSM_chip/unlock_pad]  -name I2O -group cost_group:FSM_chip/I2O
+# BEGIN DFT SECTION
+set_db -quiet dft_scan_style muxed_scan
+set_db -quiet dft_scanbit_waveform_analysis false
+# END DFT SECTION
+set_db -quiet design:FSM_chip .seq_reason_deleted_internal {}
+set_db -quiet design:FSM_chip .qos_by_stage {{to_generic {wns -11111111} {tns -111111111} {vep -111111111} {area 5656} {cell_count 22} {utilization  0.00} {runtime 0 92 0 5} }{first_condense {wns -11111111} {tns -111111111} {vep -111111111} {area 5624} {cell_count 18} {utilization  0.00} {runtime 1 93 0 5} }{second_condense {wns -11111111} {tns -111111111} {vep -111111111} {area 5624} {cell_count 18} {utilization  0.00} {runtime 0 93 0 6} }{reify {wns 5773} {tns 0} {vep 0} {area 5507} {cell_count 16} {utilization  0.00} {runtime 0 93 0 6} }{global_incr_map {wns 5778} {tns 0} {vep 0} {area 5463} {cell_count 14} {utilization  0.00} {runtime 0 93 0 6} }{incr_opt {wns 214748365} {tns 0} {vep 0} {area 5463} {cell_count 14} {utilization  0.00} {runtime 0 94 0 6} }{incr_opt {wns 214748365} {tns 0} {vep 0} {area 5463} {cell_count 14} {utilization  0.00} {runtime 0 94 0 6} }}
+set_db -quiet design:FSM_chip .seq_mbci_coverage 0.0
+set_db -quiet design:FSM_chip .hdl_user_name FSM_chip
+set_db -quiet design:FSM_chip .hdl_filelist {{default -v2001 {SYNTHESIS} {/home/vlsi/C2S/FSM_R2G/2_Synthesis/RTL/FSM_chip.v /home/vlsi/C2S/FSM_R2G/2_Synthesis/RTL/FSM.v} {. /home/vlsi/C2S/FSM_R2G/2_Synthesis/RTL} {}}}
+set_db -quiet design:FSM_chip .verification_directory fv/FSM_chip
+set_db -quiet design:FSM_chip .lp_clock_gating_max_flops inf
+set_db -quiet port:FSM_chip/clk_pad .original_name clk_pad
+set_db -quiet port:FSM_chip/rst_pad .input_slew_max_rise 2500.0
+set_db -quiet port:FSM_chip/rst_pad .input_slew_max_fall 2500.0
+set_db -quiet port:FSM_chip/rst_pad .input_slew_min_rise 1000.0
+set_db -quiet port:FSM_chip/rst_pad .input_slew_min_fall 1000.0
+set_db -quiet port:FSM_chip/rst_pad .original_name rst_pad
+set_db -quiet port:FSM_chip/din_pad .input_slew_max_rise 2500.0
+set_db -quiet port:FSM_chip/din_pad .input_slew_max_fall 2500.0
+set_db -quiet port:FSM_chip/din_pad .input_slew_min_rise 1000.0
+set_db -quiet port:FSM_chip/din_pad .input_slew_min_fall 1000.0
+set_db -quiet port:FSM_chip/din_pad .original_name din_pad
+set_db -quiet port:FSM_chip/unlock_pad .external_pin_cap_min 5000.0
+set_db -quiet port:FSM_chip/unlock_pad .external_capacitance_max {5000.0 5000.0}
+set_db -quiet port:FSM_chip/unlock_pad .external_capacitance_min 5000.0
+set_db -quiet port:FSM_chip/unlock_pad .original_name unlock_pad
+set_db -quiet port:FSM_chip/unlock_pad .external_pin_cap {5000.0 5000.0}
+set_db -quiet module:FSM_chip/FSM .hdl_user_name FSM
+set_db -quiet module:FSM_chip/FSM .hdl_filelist {{default -v2001 {SYNTHESIS} {/home/vlsi/C2S/FSM_R2G/2_Synthesis/RTL/FSM.v} {. /home/vlsi/C2S/FSM_R2G/2_Synthesis/RTL} {}}}
+set_db -quiet module:FSM_chip/FSM .lp_clock_gating_max_flops inf
+set_db -quiet inst:FSM_chip/u_FSM/unlock_reg .original_name u_FSM/unlock
+set_db -quiet inst:FSM_chip/u_FSM/unlock_reg .orig_hdl_instantiated false
+set_db -quiet inst:FSM_chip/u_FSM/unlock_reg .single_bit_orig_name u_FSM/unlock
+set_db -quiet inst:FSM_chip/u_FSM/unlock_reg .gint_phase_inversion false
+set_db -quiet pin:FSM_chip/u_FSM/unlock_reg/Q .original_name u_FSM/unlock/q
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[1]} .original_name {{u_FSM/present_state[1]}}
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[1]} .orig_hdl_instantiated false
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[1]} .single_bit_orig_name {u_FSM/present_state[1]}
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[1]} .gint_phase_inversion false
+set_db -quiet {pin:FSM_chip/u_FSM/present_state_reg[1]/Q} .original_name {u_FSM/present_state[1]/q}
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[0]} .original_name {{u_FSM/present_state[0]}}
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[0]} .orig_hdl_instantiated false
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[0]} .single_bit_orig_name {u_FSM/present_state[0]}
+set_db -quiet {inst:FSM_chip/u_FSM/present_state_reg[0]} .gint_phase_inversion false
+set_db -quiet {pin:FSM_chip/u_FSM/present_state_reg[0]/Q} .original_name {u_FSM/present_state[0]/q}
+# BEGIN PMBIST SECTION
+# END PMBIST SECTION
+set_db -quiet source_verbose true
+#############################################################
+#####   FLOW WRITE   ########################################
+##
+## Written by Genus(TM) Synthesis Solution version 21.14-s082_1
+## flowkit v21.12-s008_1
+## Written on 17:36:29 08-Jul 2026
+#############################################################
+#####   Flow Definitions   ##################################
+
+#############################################################
+#####   Step Definitions   ##################################
+
+
+#############################################################
+#####   Attribute Definitions   #############################
+
+if {[is_attribute flow_edit_end_steps -obj_type root]} {set_db flow_edit_end_steps {}}
+if {[is_attribute flow_edit_start_steps -obj_type root]} {set_db flow_edit_start_steps {}}
+if {[is_attribute flow_footer_tcl -obj_type root]} {set_db flow_footer_tcl {}}
+if {[is_attribute flow_header_tcl -obj_type root]} {set_db flow_header_tcl {}}
+if {[is_attribute flow_metadata -obj_type root]} {set_db flow_metadata {}}
+if {[is_attribute flow_setup_config -obj_type root]} {set_db flow_setup_config {HUDDLE {!!map {}}}}
+if {[is_attribute flow_step_begin_tcl -obj_type root]} {set_db flow_step_begin_tcl {}}
+if {[is_attribute flow_step_check_tcl -obj_type root]} {set_db flow_step_check_tcl {}}
+if {[is_attribute flow_step_end_tcl -obj_type root]} {set_db flow_step_end_tcl {}}
+if {[is_attribute flow_step_order -obj_type root]} {set_db flow_step_order {}}
+if {[is_attribute flow_summary_tcl -obj_type root]} {set_db flow_summary_tcl {}}
+if {[is_attribute flow_template_feature_definition -obj_type root]} {set_db flow_template_feature_definition {}}
+if {[is_attribute flow_template_type -obj_type root]} {set_db flow_template_type {}}
+if {[is_attribute flow_template_tools -obj_type root]} {set_db flow_template_tools {}}
+if {[is_attribute flow_template_version -obj_type root]} {set_db flow_template_version {}}
+if {[is_attribute flow_user_templates -obj_type root]} {set_db flow_user_templates {}}
+
+
+#############################################################
+#####   Flow History   ######################################
+
+if {[is_attribute flow_user_templates -obj_type root]} {set_db flow_user_templates {}}
+if {[is_attribute flow_plugin_steps -obj_type root]} {set_db flow_plugin_steps {}}
+if {[is_attribute flow_template_type -obj_type root]} {set_db flow_template_type {}}
+if {[is_attribute flow_template_tools -obj_type root]} {set_db flow_template_tools {}}
+if {[is_attribute flow_template_version -obj_type root]} {set_db flow_template_version {}}
+if {[is_attribute flow_template_feature_definition -obj_type root]} {set_db flow_template_feature_definition {}}
+if {[is_attribute flow_remark -obj_type root]} {set_db flow_remark {}}
+if {[is_attribute flow_features -obj_type root]} {set_db flow_features {}}
+if {[is_attribute flow_feature_values -obj_type root]} {set_db flow_feature_values {}}
+if {[is_attribute flow_write_db_args -obj_type root]} {set_db flow_write_db_args {}}
+if {[is_attribute flow_write_db_sdc -obj_type root]} {set_db flow_write_db_sdc true}
+if {[is_attribute flow_write_db_common -obj_type root]} {set_db flow_write_db_common false}
+if {[is_attribute flow_post_db_overwrite -obj_type root]} {set_db flow_post_db_overwrite {}}
+if {[is_attribute flow_step_order -obj_type root]} {set_db flow_step_order {}}
+if {[is_attribute flow_step_begin_tcl -obj_type root]} {set_db flow_step_begin_tcl {}}
+if {[is_attribute flow_step_end_tcl -obj_type root]} {set_db flow_step_end_tcl {}}
+if {[is_attribute flow_step_last -obj_type root]} {set_db flow_step_last {}}
+if {[is_attribute flow_step_current -obj_type root]} {set_db flow_step_current {}}
+if {[is_attribute flow_step_canonical_current -obj_type root]} {set_db flow_step_canonical_current {}}
+if {[is_attribute flow_step_next -obj_type root]} {set_db flow_step_next {}}
+if {[is_attribute flow_working_directory -obj_type root]} {set_db flow_working_directory .}
+if {[is_attribute flow_branch -obj_type root]} {set_db flow_branch {}}
+if {[is_attribute flow_caller_data -obj_type root]} {set_db flow_caller_data {}}
+if {[is_attribute flow_metrics_snapshot_uuid -obj_type root]} {set_db flow_metrics_snapshot_uuid ea9af25d-2a02-438c-a591-e7a9044ac217}
+if {[is_attribute flow_starting_db -obj_type root]} {set_db flow_starting_db {}}
+if {[is_attribute flow_db_directory -obj_type root]} {set_db flow_db_directory dbs}
+if {[is_attribute flow_report_directory -obj_type root]} {set_db flow_report_directory reports}
+if {[is_attribute flow_log_directory -obj_type root]} {set_db flow_log_directory logs}
+if {[is_attribute flow_mail_to -obj_type root]} {set_db flow_mail_to {}}
+if {[is_attribute flow_exit_when_done -obj_type root]} {set_db flow_exit_when_done false}
+if {[is_attribute flow_mail_on_error -obj_type root]} {set_db flow_mail_on_error false}
+if {[is_attribute flow_summary_tcl -obj_type root]} {set_db flow_summary_tcl {}}
+if {[is_attribute flow_history -obj_type root]} {set_db flow_history {}}
+if {[is_attribute flow_step_last_status -obj_type root]} {set_db flow_step_last_status not_run}
+if {[is_attribute flow_step_last_msg -obj_type root]} {set_db flow_step_last_msg {}}
+if {[is_attribute flow_run_tag -obj_type root]} {set_db flow_run_tag {}}
+if {[is_attribute flow_current_cache -obj_type root]} {set_db flow_current_cache {}}
+if {[is_attribute flow_step_order_cache -obj_type root]} {set_db flow_step_order_cache {}}
+if {[is_attribute flow_step_results_cache -obj_type root]} {set_db flow_step_results_cache {}}
+if {[is_attribute flow_metadata -obj_type root]} {set_db flow_metadata {}}
+if {[is_attribute flow_execute_in_global -obj_type root]} {set_db flow_execute_in_global true}
+if {[is_attribute flow_overwrite_db -obj_type root]} {set_db flow_overwrite_db false}
+if {[is_attribute flow_print_run_information -obj_type root]} {set_db flow_print_run_information false}
+if {[is_attribute flow_verbose -obj_type root]} {set_db flow_verbose true}
+if {[is_attribute flow_print_run_information_full -obj_type root]} {set_db flow_print_run_information_full false}
+if {[is_attribute flow_header_tcl -obj_type root]} {set_db flow_header_tcl {}}
+if {[is_attribute flow_footer_tcl -obj_type root]} {set_db flow_footer_tcl {}}
+if {[is_attribute flow_init_header_tcl -obj_type root]} {set_db flow_init_header_tcl {}}
+if {[is_attribute flow_init_footer_tcl -obj_type root]} {set_db flow_init_footer_tcl {}}
+if {[is_attribute flow_edit_start_steps -obj_type root]} {set_db flow_edit_start_steps {}}
+if {[is_attribute flow_edit_end_steps -obj_type root]} {set_db flow_edit_end_steps {}}
+if {[is_attribute flow_step_last_number -obj_type root]} {set_db flow_step_last_number 0}
+if {[is_attribute flow_autoload_applets -obj_type root]} {set_db flow_autoload_applets false}
+if {[is_attribute flow_autoload_dir -obj_type root]} {set_db flow_autoload_dir error}
+if {[is_attribute flow_skip_auto_db_save -obj_type root]} {set_db flow_skip_auto_db_save true}
+if {[is_attribute flow_skip_auto_generate_metrics -obj_type root]} {set_db flow_skip_auto_generate_metrics false}
+if {[is_attribute flow_top -obj_type root]} {set_db flow_top {}}
+if {[is_attribute flow_hier_path -obj_type root]} {set_db flow_hier_path {}}
+if {[is_attribute flow_schedule -obj_type root]} {set_db flow_schedule {}}
+if {[is_attribute flow_step_check_tcl -obj_type root]} {set_db flow_step_check_tcl {}}
+if {[is_attribute flow_script -obj_type root]} {set_db flow_script {}}
+if {[is_attribute flow_yaml_script -obj_type root]} {set_db flow_yaml_script {}}
+if {[is_attribute flow_cla_enabled_features -obj_type root]} {set_db flow_cla_enabled_features {}}
+if {[is_attribute flow_cla_inject_tcl -obj_type root]} {set_db flow_cla_inject_tcl {}}
+if {[is_attribute flow_error_message -obj_type root]} {set_db flow_error_message {}}
+if {[is_attribute flow_error_errorinfo -obj_type root]} {set_db flow_error_errorinfo {}}
+if {[is_attribute flow_exclude_time_for_init_flow -obj_type root]} {set_db flow_exclude_time_for_init_flow false}
+if {[is_attribute flow_error_write_db -obj_type root]} {set_db flow_error_write_db true}
+if {[is_attribute flow_advanced_metric_isolation -obj_type root]} {set_db flow_advanced_metric_isolation flow}
+if {[is_attribute flow_yaml_root -obj_type root]} {set_db flow_yaml_root {}}
+if {[is_attribute flow_yaml_root_dir -obj_type root]} {set_db flow_yaml_root_dir {}}
+if {[is_attribute flow_setup_config -obj_type root]} {set_db flow_setup_config {HUDDLE {!!map {}}}}
+
+#############################################################
+#####   User Defined Attributes   ###########################
+

@@ -1,0 +1,514 @@
+$date
+    Jul  9, 2026  14:15:47
+$end
+$version
+    TOOL:	xmsim(64)	22.09-s003
+$end
+$timescale
+    1 ps
+$end
+
+$scope module FSM_tb $end
+$var reg       1 !    clk $end
+$var reg       1 "    rst_n $end
+$var reg       1 #    din $end
+$var wire      1 $    unlock  $end
+
+$scope module dut $end
+$var wire      1 %    clk_pad  $end
+$var wire      1 &    rst_pad  $end
+$var wire      1 '    din_pad  $end
+$var wire      1 $    unlock_pad  $end
+$var wire      1 (    clk  $end
+$var wire      1 )    din  $end
+$var wire      1 *    rst_n  $end
+$var wire      1 +    unlock  $end
+
+$scope module u_FSM $end
+$var wire      1 (    clk  $end
+$var wire      1 *    rst_n  $end
+$var wire      1 )    din  $end
+$var wire      1 +    unlock  $end
+$var wire      1 ,    present_state [1] $end
+$var wire      1 -    present_state [0] $end
+$var wire      1 .    n_0  $end
+$var wire      1 /    n_1  $end
+$var wire      1 0    n_2  $end
+$var wire      1 1    n_3  $end
+$var wire      1 2    n_4  $end
+$var wire      1 3    n_5  $end
+$var wire      1 4    n_6  $end
+
+$scope module unlock_reg $end
+$var wire      1 (    CP  $end
+$var wire      1 4    D  $end
+$var wire      1 +    Q  $end
+$var reg       1 5    notifier $end
+$var wire      1 6    IQN  $end
+$var wire      1 4    delayed_D  $end
+$var wire      1 (    delayed_CP  $end
+
+$scope module U$1 $end
+$var wire      1 +    Q  $end
+$var wire      1 6    QN  $end
+$var wire      1 7    S  $end
+$var wire      1 8    R  $end
+$var wire      1 (    CK  $end
+$var wire      1 4    D  $end
+$var wire      1 9    N1  $end
+$var reg       1 :    notifier $end
+$var wire      1 7    delayed_S  $end
+$var wire      1 8    delayed_R  $end
+$var wire      1 4    delayed_D  $end
+$var wire      1 (    delayed_CK  $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module g160__2398 $end
+$var wire      1 )    A1  $end
+$var wire      1 *    A2  $end
+$var wire      1 ,    A3  $end
+$var wire      1 -    A4  $end
+$var wire      1 4    Z  $end
+$upscope $end
+
+
+$scope module \present_state_reg[1]  $end
+$var wire      1 (    CP  $end
+$var wire      1 3    D  $end
+$var wire      1 ,    Q  $end
+$var reg       1 ;    notifier $end
+$var wire      1 <    IQN  $end
+$var wire      1 3    delayed_D  $end
+$var wire      1 (    delayed_CP  $end
+
+$scope module U$1 $end
+$var wire      1 ,    Q  $end
+$var wire      1 <    QN  $end
+$var wire      1 =    S  $end
+$var wire      1 >    R  $end
+$var wire      1 (    CK  $end
+$var wire      1 3    D  $end
+$var wire      1 ?    N1  $end
+$var reg       1 @    notifier $end
+$var wire      1 =    delayed_S  $end
+$var wire      1 >    delayed_R  $end
+$var wire      1 3    delayed_D  $end
+$var wire      1 (    delayed_CK  $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module \present_state_reg[0]  $end
+$var wire      1 (    CP  $end
+$var wire      1 2    D  $end
+$var wire      1 -    Q  $end
+$var reg       1 A    notifier $end
+$var wire      1 B    IQN  $end
+$var wire      1 2    delayed_D  $end
+$var wire      1 (    delayed_CP  $end
+
+$scope module U$1 $end
+$var wire      1 -    Q  $end
+$var wire      1 B    QN  $end
+$var wire      1 C    S  $end
+$var wire      1 D    R  $end
+$var wire      1 (    CK  $end
+$var wire      1 2    D  $end
+$var wire      1 E    N1  $end
+$var reg       1 F    notifier $end
+$var wire      1 C    delayed_S  $end
+$var wire      1 D    delayed_R  $end
+$var wire      1 2    delayed_D  $end
+$var wire      1 (    delayed_CK  $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module g186__5107 $end
+$var wire      1 .    A  $end
+$var wire      1 0    B  $end
+$var wire      1 )    C1  $end
+$var wire      1 1    C2  $end
+$var wire      1 3    ZN  $end
+$var wire      1 G    n$1  $end
+$var wire      1 H    n$2  $end
+$upscope $end
+
+
+$scope module g187__6260 $end
+$var wire      1 .    A  $end
+$var wire      1 0    B  $end
+$var wire      1 /    C1  $end
+$var wire      1 -    C2  $end
+$var wire      1 2    ZN  $end
+$var wire      1 I    n$1  $end
+$var wire      1 J    n$2  $end
+$upscope $end
+
+
+$scope module g188__4319 $end
+$var wire      1 ,    A1  $end
+$var wire      1 -    A2  $end
+$var wire      1 1    ZN  $end
+$var wire      1 K    n$1  $end
+$upscope $end
+
+
+$scope module g189__8428 $end
+$var wire      1 )    A1  $end
+$var wire      1 ,    A2  $end
+$var wire      1 0    ZN  $end
+$upscope $end
+
+
+$scope module g190 $end
+$var wire      1 )    I  $end
+$var wire      1 /    ZN  $end
+$upscope $end
+
+
+$scope module g191 $end
+$var wire      1 *    I  $end
+$var wire      1 .    ZN  $end
+$upscope $end
+
+$upscope $end
+
+
+$scope module u_pad_clk $end
+$var wire      1 %    PAD  $end
+$var wire      1 (    CIN  $end
+$upscope $end
+
+
+$scope module u_pad_din $end
+$var wire      1 '    PAD  $end
+$var wire      1 )    CIN  $end
+$upscope $end
+
+
+$scope module u_pad_rst $end
+$var wire      1 &    PAD  $end
+$var wire      1 *    CIN  $end
+$upscope $end
+
+
+$scope module u_pad_unlock $end
+$var wire      1 +    I  $end
+$var wire      1 $    PAD  $end
+$upscope $end
+
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+0!
+0"
+0#
+x$
+0%
+0&
+0'
+0(
+0)
+0*
+x+
+x,
+x-
+1.
+1/
+10
+x1
+02
+03
+04
+x5
+x6
+07
+08
+x9
+x:
+x;
+x<
+0=
+0>
+x?
+x@
+xA
+xB
+0C
+0D
+xE
+xF
+1G
+1H
+1I
+1J
+xK
+$end
+#10000
+1!
+1%
+1(
+0E
+0?
+09
+16
+1<
+1B
+0-
+0,
+0+
+1K
+11
+0$
+#20000
+0!
+0%
+0(
+#30000
+1!
+1%
+1(
+#31000
+1"
+1&
+1*
+0.
+#40000
+0!
+0%
+0(
+#50000
+1!
+1%
+1(
+#51000
+1#
+1'
+1)
+0/
+0J
+12
+#60000
+0!
+0%
+0(
+#70000
+1!
+1%
+1(
+1E
+0B
+1-
+0K
+1J
+02
+01
+#80000
+0!
+0%
+0(
+#90000
+1!
+1%
+1(
+0E
+1B
+0-
+1K
+0J
+12
+11
+#91000
+0#
+0'
+0)
+1/
+1J
+02
+#100000
+0!
+0%
+0(
+#110000
+1!
+1%
+1(
+#120000
+0!
+0%
+0(
+#130000
+1!
+1%
+1(
+#131000
+0"
+0&
+0*
+1.
+#140000
+0!
+0%
+0(
+#150000
+1!
+1%
+1(
+#151000
+1"
+1&
+1*
+0.
+#160000
+0!
+0%
+0(
+#170000
+1!
+1%
+1(
+#171000
+1#
+1'
+1)
+0/
+0J
+12
+#180000
+0!
+0%
+0(
+#190000
+1!
+1%
+1(
+1E
+0B
+1-
+0K
+1J
+02
+01
+#191000
+0#
+0'
+0)
+0H
+13
+1/
+#200000
+0!
+0%
+0(
+#210000
+1!
+1%
+1(
+0E
+1?
+0<
+1B
+0-
+1,
+1K
+11
+1H
+03
+#211000
+1#
+1'
+1)
+0/
+00
+0G
+13
+0J
+0I
+12
+#220000
+0!
+0%
+0(
+#230000
+1!
+1%
+1(
+1E
+0B
+1-
+0K
+1J
+14
+#240000
+0!
+0%
+0(
+#250000
+1!
+1%
+1(
+19
+06
+1+
+1$
+#260000
+0!
+0%
+0(
+#270000
+1!
+1%
+1(
+#280000
+0!
+0%
+0(
+#290000
+1!
+1%
+1(
+#291000
+0#
+0'
+0)
+1/
+10
+04
+1G
+03
+1I
+02
+#300000
+0!
+0%
+0(
+#310000
+1!
+1%
+1(
+0E
+0?
+09
+16
+1<
+1B
+0-
+0,
+0+
+1K
+0$
+#320000
+0!
+0%
+0(
+#330000
+1!
