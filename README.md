@@ -9,7 +9,8 @@ A sequence-detector based **digital lock** implemented as a Finite State Machine
 | Item | Details |
 |---|---|
 | **Design** | Sequence detector FSM (digital lock) |
-| **Detected sequence** | `1 0 1 1` (serial, on `din`) |
+| **Sequence / series** | `1 0 1 1` (serial bit stream on `din`, MSB-first in time as `1→0→1→1`) |
+| **Detector type** | Overlapping sequence detector (reuses the last `1` as a possible start of next match) |
 | **Output** | `unlock` = HIGH when correct sequence is received |
 | **Reset** | Active-low asynchronous reset (`rst_n`) |
 | **Clock** | 50 MHz (`clk`, 20 ns period) |
