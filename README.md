@@ -123,6 +123,11 @@ Defined in `2_Synthesis/constraints/constraints_top.sdc`:
 |---|---|
 | ![Layout view 1](docs/images/layout_view_1.png) | ![Layout view 2](docs/images/layout_view_2.png) |
 
+## Additional Documentation
+
+- [`PROJECT_INFO.md`](PROJECT_INFO.md) — project details and FSM sequence/series information.
+- [`REQUIREMENTS.md`](REQUIREMENTS.md) — tool, OS, and PDK/library requirements.
+
 ## How to Run (Cadence lab environment)
 
 > These scripts were written for a Red Hat Linux environment with Cadence tools and the SCL 180 nm PDK installed. Tool commands/paths may need adjustment for your setup.
